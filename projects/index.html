@@ -47,21 +47,19 @@
 
   section{padding:clamp(28px,5vw,42px) 0}
   .label{font-size:.78rem;letter-spacing:.14em;color:var(--accent);margin:0 0 1rem;font-weight:600}
-  h2{font-size:clamp(1.15rem,2.2vw,1.32rem);margin:0 0 1rem;font-weight:700;letter-spacing:-.005em}
-  .intro{margin:0 0 clamp(22px,4vw,30px);color:var(--ink-soft)}
-  .intro b{color:var(--ink);font-weight:600}
+  h2{font-size:clamp(1.15rem,2.2vw,1.32rem);margin:0 0 .9rem;font-weight:700;letter-spacing:-.005em}
+  .intro{margin:0 0 clamp(20px,4vw,28px);color:var(--ink-soft);font-size:.97rem}
 
   ul.projects{list-style:none;margin:0;padding:0}
-  ul.projects li{border-top:1px solid var(--rule);padding:clamp(20px,3.5vw,26px) 0}
+  ul.projects li{border-top:1px solid var(--rule);padding:clamp(18px,3.2vw,24px) 0}
   ul.projects li:last-child{border-bottom:1px solid var(--rule)}
-  .kind{font-size:.76rem;letter-spacing:.12em;color:var(--muted);margin:0 0 .45rem;font-weight:600}
-  .title{font-size:clamp(1.05rem,2vw,1.18rem);font-weight:700;margin:0 0 .5rem;line-height:1.6}
-  .desc{margin:0 0 .8rem;color:var(--ink-soft);font-size:.97rem;line-height:1.9}
+  .kind{font-size:.76rem;letter-spacing:.12em;color:var(--muted);margin:0 0 .4rem;font-weight:600}
+  .title{font-size:clamp(1.05rem,2vw,1.18rem);font-weight:700;margin:0 0 .35rem;line-height:1.6}
+  .desc{margin:0 0 .6rem;color:var(--ink-soft);font-size:.97rem;line-height:1.85}
   .open{font-size:.94rem;white-space:nowrap}
   .open::after{content:" ↗"}
 
-  .note{border:1px solid var(--rule);border-radius:6px;padding:.9rem 1.05rem;margin:clamp(24px,4vw,32px) 0 0;color:var(--muted);font-size:.88rem;line-height:1.85}
-  .note b{color:var(--ink-soft);font-weight:600}
+  .note{margin:clamp(20px,4vw,28px) 0 0;color:var(--muted);font-size:.86rem;line-height:1.8}
 
   footer{padding:clamp(24px,5vw,40px) 0 clamp(34px,6vw,48px);border-top:1px solid var(--rule);margin-top:clamp(28px,5vw,44px);color:var(--muted);font-size:.86rem}
   footer p{margin:0 0 .35rem}
@@ -83,27 +81,27 @@
   <section>
     <p class="label">المشاريع</p>
     <h2>نماذج تُفتح وتُقرأ، لا تُوصف</h2>
-    <p class="intro">كل مشروع هنا <b>نموذج كامل</b> يُفتح في المتصفح ويُقرأ على الهاتف كما يُقرأ على الشاشة الكبيرة: الملف النهائي، والرابط الذي يشتغل، والقرار الذي بُني عليه. البيانات تجريبية حيث يُذكر ذلك، والغرض عرض المستوى لا تسليم عميل بعينه.</p>
+    <p class="intro">كل مشروع هنا نموذج كامل يُفتح في المتصفح ويُقرأ على الهاتف كما على الشاشة. البيانات تجريبية حيث يُذكر ذلك.</p>
 
     <ul class="projects">
 
       <li>
         <p class="kind">تصميم شعار وهوية بصرية</p>
         <h3 class="title">مَدى — محمصة قهوة مختصة</h3>
-        <p class="desc">شعار مبني على فكرة واحدة (شمس فوق أفق = التحميصة الأولى)، بستة متغيرات وقواعد استخدام ومساحة آمنة وحدود دنيا للمقاس، ولوحة ألوان بأكوادها وخطّ واحد بعائلتين. ومعها تطبيقات على البطاقة والكيس والكوب واللافتة والأفاتار، وملفات SVG وPNG وورقة هوية PDF قابلة للتنزيل.</p>
+        <p class="desc">شعار بستة متغيرات ودليل استخدام ولوحة ألوان، وتطبيقاته على البطاقة والكيس واللافتة، وملفات SVG وPDF للتنزيل.</p>
         <a class="open" href="mada-logo.html">افتح النموذج</a>
       </li>
 
       <li>
         <p class="kind">تحليل بيانات وتقرير منسّق</p>
         <h3 class="title">تحليل مبيعات ١١ شهرًا — تقرير تنفيذي</h3>
-        <p class="desc">٤٬٦٦٤ طلبًا من ١٢ شهرًا، نُظّفت ووُحّدت ثم خرجت في تقرير من صفحة واحدة: ما الذي نما فعلًا، وأين ينزف الربح، وأي قرار يُتخذ الآن. تقرير مصوّر مع ملف PDF وبيانات خام (CSV) يمكن فتحها والتحقق منها.</p>
-        <a class="open" href="https://sales-report-ar.netlify.app">افتح النموذج</a>
+        <p class="desc">٤٬٦٦٤ طلبًا في تقرير من صفحة واحدة: ما نما، وأين ينزف الربح، وأي قرار يُتخذ الآن — مع PDF وبيانات خام.</p>
+        <a class="open" href="sales-report/">افتح النموذج</a>
       </li>
 
     </ul>
 
-    <p class="note"><b>ملاحظة:</b> هذه نماذج عرض أُعدّت لبيان المستوى، والأسماء والأرقام فيها تجريبية إلا ما أُشير إلى أنه بيانات عميل. لا تُستخدم أسماء شركات أو عملاء حقيقيين في أي نموذج.</p>
+    <p class="note">نماذج عرض لبيان المستوى؛ الأسماء والأرقام تجريبية إلا ما أُشير إلى أنه بيانات عميل، ولا تُستخدم فيها أسماء شركات أو عملاء حقيقيين.</p>
   </section>
 
   <footer>
