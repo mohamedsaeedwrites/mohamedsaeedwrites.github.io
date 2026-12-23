@@ -114,6 +114,28 @@ tr:last-child td{border-bottom:none}
  border-radius:999px;padding:5px 12px;font-size:10.5px}
 .pill{display:inline-block;background:#F1F4F8;border:1px solid #E1E6ED;color:#4A5568;border-radius:999px;
  padding:2px 8px;font-size:10px;margin-inline-start:6px}
+
+/* ---- screen-first hero (print untouched) ---- */
+.hero{display:none}
+@media screen{
+ .hero{display:block;padding:18px 0 4px}
+ .hero .hero-title{font-size:clamp(22px,3.2vw,30px);line-height:1.3;margin:0 0 14px;font-weight:700;letter-spacing:-.4px;color:#fff}
+ .hero .num{font-size:clamp(44px,6.6vw,72px);font-weight:800;letter-spacing:-1.5px;line-height:1.02;font-variant-numeric:tabular-nums;color:#fff}
+ .hero .num small{font-size:clamp(15px,2vw,22px);font-weight:600;color:#AEB9CB;margin-inline-start:8px;letter-spacing:0}
+ .hero .cap{font-size:13.5px;color:#AEB9CB;margin-top:9px;max-width:62ch;line-height:1.7}
+ .cover .coverart{opacity:.92;margin-top:8px}
+ .cover .in h1{display:none}
+}
+@media screen and (min-width:861px){
+ .page{width:min(1120px,calc(100vw - 56px));min-height:auto;padding:26px 34px 22px}
+ .cover{min-height:auto;justify-content:flex-start}
+ .cover .top{padding:22px 34px 0}
+ .cover .in{padding:16px 34px 22px}
+ .cover .coverart{padding:0 26px}
+ .cover .lede{font-size:14.5px;max-width:82ch}
+ .cover .glow{width:640px;height:640px}
+ .hero{padding:22px 0 6px}
+}
 .dl{position:fixed;left:22px;bottom:22px;background:#0B1220;color:#fff;text-decoration:none;border-radius:999px;
  padding:11px 20px;font-size:12.5px;box-shadow:0 8px 22px rgba(11,18,32,.3);z-index:9}
 </style></head><body>
@@ -121,6 +143,12 @@ tr:last-child td{border-bottom:none}
 <div class="glow"></div><div class="glow2"></div>
 <div class="top"><span class="brandline">تقرير تحليلي · عيّنة خدمة</span>
 <span class="badge">بيانات تجريبية لأغراض العرض</span></div>
+<div class="hero">
+<h1 class="hero-title">أداء المبيعات في أحد عشر شهرًا</h1>
+<div class="num">2,979,480<small>ج.م</small></div>
+<div class="cap">صافي الإيرادات بعد استبعاد المرتجعات — من 4,664 طلبًا، بنمو 44.9% في النصف الثاني.</div>
+</div>
+
 <div class="coverart"><svg viewBox="0 0 720 290" width="100%" height="auto" aria-hidden="true">
 <defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1">
 <stop offset="0%" stop-color="#0E9F6E" stop-opacity=".55"/><stop offset="100%" stop-color="#0E9F6E" stop-opacity="0"/>
