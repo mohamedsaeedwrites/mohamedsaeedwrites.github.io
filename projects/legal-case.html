@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عرض تقديمي — مطالبة مالية تجارية | عيّنة توضيحية</title>
+<meta name="description" content="عرض تقديمي قانوني لعميل: وقائع، أساس قانوني، أدلة، تقدير مخاطر، طلبات، وبدائل الاسترداد — عيّنة توضيحية ببيانات افتراضية.">
+<meta name="theme-color" content="#0B1424">
+<style>
+  :root{
+    --ink:#0B1424;
+    --panel:#101C30;
+    --panel2:#0E1930;
+    --cream:#F4EFE6;
+    --cream-2:#D9D2C6;
+    --muted:#93A1B5;
+    --brass:#C8A96A;
+    --brass-soft:rgba(200,169,106,.30);
+    --line:rgba(200,169,106,.22);
+    --good:#7FC8A0;
+    --warn:#E0A15F;
+    --bad:#D9736B;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--ink);color:var(--cream);
+    font-family:"Tajawal","Cairo","Noto Naskh Arabic",-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;line-height:1.75;
+  }
+  a{color:var(--brass)}
+  .deck{height:100vh;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+  .slide{
+    min-height:100vh;scroll-snap-align:start;position:relative;
+    padding:clamp(24px,4.2vw,54px) clamp(20px,5vw,72px);
+    display:flex;flex-direction:column;justify-content:center;
+    border-bottom:1px solid rgba(255,255,255,.05);
+  }
+  .slide:nth-child(even){background:var(--panel2)}
+  .snum{
+    position:absolute;top:clamp(16px,2.4vw,26px);left:clamp(20px,5vw,72px);
+    font-size:.72rem;letter-spacing:.18em;color:var(--brass);opacity:.85;font-weight:600;
+  }
+  .brand{
+    position:absolute;top:clamp(16px,2.4vw,26px);right:clamp(20px,5vw,72px);
+    font-size:.72rem;letter-spacing:.1em;color:var(--muted);
+  }
+  h1{font-size:clamp(1.7rem,3.4vw,3.1rem);line-height:1.25;margin:0 0 1rem;font-weight:700;letter-spacing:-.6px}
+  h2{font-size:clamp(1.3rem,2.4vw,2.1rem);line-height:1.35;margin:0 0 1.4rem;font-weight:700;letter-spacing:-.3px}
+  h2:after{content:"";display:block;width:56px;height:3px;background:var(--brass);border-radius:2px;margin-top:14px}
+  p{margin:0 0 .8rem;color:var(--cream-2);font-size:clamp(.92rem,1.15vw,1.06rem)}
+  .lead{font-size:clamp(1rem,1.35vw,1.2rem);color:var(--cream);max-width:70ch}
+  .kicker{font-size:.76rem;letter-spacing:.22em;color:var(--brass);margin:0 0 1rem;font-weight:600}
+  .badge{
+    display:inline-block;border:1px solid var(--brass-soft);color:var(--brass);
+    border-radius:999px;padding:5px 14px;font-size:.74rem;letter-spacing:.04em;
+  }
+  .grid{display:grid;gap:clamp(12px,1.6vw,22px)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .card{
+    background:linear-gradient(180deg,rgba(255,255,255,.045),rgba(255,255,255,.015));
+    border:1px solid var(--line);border-radius:14px;padding:clamp(14px,1.7vw,22px);
+  }
+  .card h3{margin:0 0 .45rem;font-size:clamp(.98rem,1.3vw,1.12rem);font-weight:700;color:var(--cream)}
+  .card p{margin:0;font-size:clamp(.86rem,1.05vw,.96rem);line-height:1.8}
+  .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,26px);margin-top:6px}
+  .stat{border-top:2px solid var(--brass);padding-top:14px}
+  .stat .n{font-size:clamp(1.9rem,4.4vw,3.4rem);font-weight:800;letter-spacing:-1.4px;line-height:1.05;font-variant-numeric:tabular-nums}
+  .stat .n small{font-size:clamp(.8rem,1.2vw,1rem);font-weight:600;color:var(--muted);margin-inline-start:6px;letter-spacing:0}
+  .stat .l{font-size:clamp(.82rem,.95vw,.9rem);color:var(--muted);margin-top:8px}
+
+  /* timeline */
+  .tl{list-style:none;margin:8px 0 0;padding:0;border-right:1px solid var(--line)}
+  .tl li{position:relative;padding:0 26px 16px 0}
+  .tl li:before{content:"";position:absolute;right:-5px;top:11px;width:9px;height:9px;border-radius:50%;background:var(--brass);box-shadow:0 0 0 4px rgba(200,169,106,.14)}
+  .tl .d{font-size:.78rem;color:var(--brass);letter-spacing:.06em;font-variant-numeric:tabular-nums}
+  .tl .t{font-size:clamp(.9rem,1.1vw,1rem);color:var(--cream-2);line-height:1.7}
+
+  table{width:100%;border-collapse:collapse;margin-top:6px}
+  th{font-size:.78rem;color:var(--muted);font-weight:600;text-align:right;padding:10px 10px;border-bottom:1px solid rgba(255,255,255,.12)}
+  td{font-size:clamp(.84rem,1.02vw,.95rem);padding:11px 10px;border-bottom:1px solid rgba(255,255,255,.07);color:var(--cream-2);vertical-align:top}
+  tr:last-child td{border-bottom:none}
+  .tag{display:inline-block;border-radius:6px;padding:2px 9px;font-size:.76rem;font-weight:600;white-space:nowrap}
+  .hi{background:rgba(127,200,160,.14);color:var(--good);border:1px solid rgba(127,200,160,.3)}
+  .mid{background:rgba(224,161,95,.13);color:var(--warn);border:1px solid rgba(224,161,95,.3)}
+  .lo{background:rgba(217,115,107,.13);color:var(--bad);border:1px solid rgba(217,115,107,.3)}
+
+  .bar{height:9px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin-top:8px}
+  .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brass),#E3C88F)}
+
+  .note{
+    border-right:3px solid var(--brass);background:rgba(200,169,106,.07);
+    padding:12px 16px;border-radius:8px;font-size:clamp(.84rem,1vw,.93rem);color:var(--cream-2);
+  }
+  .note b{color:var(--brass)}
+  ol.steps{list-style:none;counter-reset:s;margin:6px 0 0;padding:0}
+  ol.steps li{counter-increment:s;position:relative;padding:0 46px 16px 0;font-size:clamp(.88rem,1.06vw,.98rem);color:var(--cream-2)}
+  ol.steps li:before{
+    content:counter(s);position:absolute;right:0;top:-2px;width:30px;height:30px;border-radius:9px;
+    background:var(--brass);color:#22190B;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:.86rem
+  }
+  ol.steps b{color:var(--cream)}
+  .cover{justify-content:flex-start;padding-top:clamp(84px,13vh,150px);background:
+    radial-gradient(760px 420px at 88% -8%,rgba(200,169,106,.16),transparent 62%),
+    radial-gradient(620px 460px at 6% 108%,rgba(200,169,106,.10),transparent 60%),var(--ink)}
+  .cover .meta{display:flex;flex-wrap:wrap;gap:10px 34px;margin-top:clamp(20px,3vw,34px);padding-top:18px;border-top:1px solid var(--line)}
+  .cover .meta div{font-size:.78rem;color:var(--muted)}
+  .cover .meta b{display:block;color:var(--cream);font-size:.92rem;font-weight:600;margin-top:3px}
+  .dots{position:fixed;top:50%;transform:translateY(-50%);left:14px;display:flex;flex-direction:column;gap:9px;z-index:5}
+  .dots a{width:8px;height:8px;border-radius:50%;background:rgba(244,239,230,.22);display:block;transition:background .2s,transform .2s}
+  .dots a.on{background:var(--brass);transform:scale(1.35)}
+  .hint{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);font-size:.7rem;color:var(--muted);opacity:.7}
+  @media screen and (max-width:860px){
+    .slide{min-height:auto;padding:56px 20px 44px}
+    .deck{height:auto;overflow:visible;scroll-snap-type:none}
+    .dots,.hint{display:none}
+    .g2,.g3,.stats{grid-template-columns:1fr}
+    .stats{gap:18px}
+    .stat .n{font-size:2rem}
+    table{display:block;overflow-x:auto;white-space:nowrap}
+    td,th{padding:9px 8px}
+    .cover{min-height:100vh}
+  }
+  @media print{
+    @page{size:A4 landscape;margin:0}
+    body{background:#0B1424}
+    .deck{height:auto;overflow:visible}
+    .dots,.hint{display:none!important}
+    .slide{min-height:0;height:210mm;page-break-after:always;break-after:page;padding:16mm 18mm;border:none;box-sizing:border-box}
+    .slide:last-child{page-break-after:auto;break-after:auto}
+    .cover{justify-content:center;min-height:150mm;padding-top:14mm}
+    .slide{justify-content:center}
+    .slide:nth-child(even){background:var(--ink)}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  }
+</style>
+</head>
+<body>
+
+<nav class="dots" aria-label="شرائح العرض">
+  <a href="#s1" class="on" aria-label="الشريحة ١"></a>
+  <a href="#s2" aria-label="الشريحة ٢"></a>
+  <a href="#s3" aria-label="الشريحة ٣"></a>
+  <a href="#s4" aria-label="الشريحة ٤"></a>
+  <a href="#s5" aria-label="الشريحة ٥"></a>
+  <a href="#s6" aria-label="الشريحة ٦"></a>
+  <a href="#s7" aria-label="الشريحة ٧"></a>
+  <a href="#s8" aria-label="الشريحة ٨"></a>
+  <a href="#s9" aria-label="الشريحة ٩"></a>
+  <a href="#s10" aria-label="الشريحة ١٠"></a>
+  <a href="#s11" aria-label="الشريحة ١١"></a>
+  <a href="#s12" aria-label="الشريحة ١٢"></a>
+</nav>
+
+<main class="deck" id="deck">
+
+  <!-- 1 -->
+  <section class="slide cover" id="s1">
+    <span class="brand">عيّنة توضيحية · نموذج عرض</span>
+    <p class="kicker">مذكرة عرض · سرّية</p>
+    <h1>مطالبة مالية تجارية<br>بقيمة ١٬٢٤٠٬٠٠٠ جنيه</h1>
+    <p class="lead">تحليل المركز القانوني، تقدير المخاطر، وخطة الاسترداد — عرض مقدَّم إلى مجلس إدارة الشركة الدائنة.</p>
+    <div style="margin-top:18px"><span class="badge">بيانات وأسماء افتراضية لأغراض العرض</span></div>
+    <div class="meta">
+      <div>العميل<b>شركة توريد صناعي (نموذج)</b></div>
+      <div>الخصم<b>شركة مقاولات (نموذج)</b></div>
+      <div>تاريخ العرض<b>ديسمبر ٢٠٢٥</b></div>
+      <div>الإعداد<b>محمد سعيد — عمل قانوني وصياغة</b></div>
+    </div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide" id="s2">
+    <span class="snum">٠٢</span><span class="brand">الصورة في أرقام</span>
+    <h2>الحق قائم؛ العقبة في التحصيل لا في الإثبات</h2>
+    <div class="stats">
+      <div class="stat">
+        <div class="n">١٬٢٤٠٬٠٠٠<small>ج.م</small></div>
+        <div class="l">أصل الدين المستحق بعد سداد جزئي</div>
+      </div>
+      <div class="stat">
+        <div class="n">١٨<small>شهرًا</small></div>
+        <div class="l">مضت من تاريخ استحقاق الفاتورة</div>
+      </div>
+      <div class="stat">
+        <div class="n">٧٠٪</div>
+        <div class="l">احتمال الاسترداد التقديري — بحسب الأدلة المتاحة</div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:clamp(18px,2.6vw,30px)"><b>الخلاصة في سطر:</b> العقد والمستندات تكفي لإثبات الدين، والتأخير ناتج عن مماطلة مدين عليه التزامات أخرى — فالتسوية السريعة قد تتفوق على الحكم البطيء.</p>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide" id="s3">
+    <span class="snum">٠٣</span><span class="brand">الوقائع</span>
+    <h2>الوقائع كما تُروى أمام المحكمة</h2>
+    <ul class="tl">
+      <li><div class="d">٥ مارس ٢٠٢٤</div><div class="t">توقيع عقد توريد بين الشركتين بقيمة ١٬٤٥٠٬٠٠٠ ج.م، بأجل سداد ٣٠ يومًا من تاريخ الفاتورة.</div></li>
+      <li><div class="d">٢ أبريل ٢٠٢٤</div><div class="t">تسليم الشحنة كاملة واستلامها بموجب محضر استلام موقّع من مدير المشتريات.</div></li>
+      <li><div class="d">١٨ أبريل ٢٠٢٤</div><div class="t">إصدار الفاتورة رقم ١١٨٧ بالقيمة المتبقية، فصار الاستحقاق في ١٨ مايو ٢٠٢٤.</div></li>
+      <li><div class="d">١٠ يونيو ٢٠٢٤</div><div class="t">وعد كتابي بالبريد الإلكتروني بالسداد خلال أسبوعين — وهو إقرار بالدين لا وعد بالتنفيذ فقط.</div></li>
+      <li><div class="d">٢٢ يوليو ٢٠٢٤</div><div class="t">سداد جزئي ٢١٠٬٠٠٠ ج.م، ثم توقف السداد نهائيًا دون سبب مكتوب.</div></li>
+      <li><div class="d">١٤ سبتمبر ٢٠٢٥</div><div class="t">إنذار رسمي على يد محضر بالمبلغ المتبقي — وهو التاريخ الذي تُحسب منه الفائدة القانونية.</div></li>
+      <li><div class="d">٢ نوفمبر ٢٠٢٥</div><div class="t">إحالة الملف إلى المحامي لبدء الإجراءات أو التفاوض على تسوية.</div></li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide" id="s4">
+    <span class="snum">٠٤</span><span class="brand">المركز القانوني</span>
+    <h2>الأساس القانوني للمطالبة</h2>
+    <div class="grid g3">
+      <div class="card">
+        <h3>العقد شريعة المتعاقدين</h3>
+        <p>المادة ١٤٧ من القانون المدني: العقد لا يُنقض ولا يُعدّل إلا باتفاق الطرفين أو لسبب يقرره القانون — فلا مجال لخفض الثمن بعد تمام التوريد.</p>
+      </div>
+      <div class="card">
+        <h3>حسن النية في التنفيذ</h3>
+        <p>المادة ١٤٨: ينفَّذ العقد وفق ما اشتمل عليه وبطريقة تتفق مع ما يوجبه حسن النية — والتنفيذ يشمل السداد في أجله، لا التسليم وحده.</p>
+      </div>
+      <div class="card">
+        <h3>الفائدة التأخيرية</h3>
+        <p>المادة ٢٢٦: عند التأخر في سداد مبلغ نقدي معلوم، تستحق فائدة ٤٪ مدنيًا و٥٪ تجاريًا من تاريخ المطالبة — والالتزام هنا تجاري.</p>
+      </div>
+    </div>
+    <p class="note" style="margin-top:clamp(16px,2.4vw,26px)"><b>الطبيعة التجارية:</b> العقد مبرم بين تاجرين لأغراض نشاطهما، فتسري أحكام قانون التجارة على الالتزام، ويُحسب التأخير على أساس تجاري مع الاستفادة من قرينة التضامن في الالتزامات التجارية حيث تنطبق.</p>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide" id="s5">
+    <span class="snum">٠٥</span><span class="brand">الأدلة</span>
+    <h2>ما نملكه فعلًا، وقوته في الإثبات</h2>
+    <table>
+      <thead><tr><th>المستند</th><th>حالته</th><th>ما يثبته</th><th>قوته</th></tr></thead>
+      <tbody>
+        <tr><td>عقد التوريد الموقّع</td><td>أصل موقّع من الطرفين</td><td>نشوء الالتزام وقيمته وأجله</td><td><span class="tag hi">عالية</span></td></tr>
+        <tr><td>محضر استلام الشحنة</td><td>أصل موقّع</td><td>تنفيذ الالتزام المقابل كاملًا</td><td><span class="tag hi">عالية</span></td></tr>
+        <tr><td>كشف حساب بنكي</td><td>صادر من البنك</td><td>السداد الجزئي — إقرار ضمني بالدين</td><td><span class="tag hi">عالية</span></td></tr>
+        <tr><td>الفاتورة ١١٨٧</td><td>صورة مطابقة للأصل</td><td>تحديد المبلغ وتاريخ الاستحقاق</td><td><span class="tag mid">متوسطة</span></td></tr>
+        <tr><td>مراسلات بريدية</td><td>نسخ إلكترونية</td><td>وعد بالسداد وإقرار بالمبلغ</td><td><span class="tag mid">متوسطة</span></td></tr>
+        <tr><td>شهادة مدير المشتريات</td><td>شاهد من طرف العميل</td><td>دعم وقائع التسليم والاستلام</td><td><span class="tag lo">تكميلية</span></td></tr>
+      </tbody>
+    </table>
+    <p class="note" style="margin-top:18px"><b>الفجوة الوحيدة:</b> لا يوجد إقرار كتابي مستقل بمبلغ المديونية بعد آخر سداد — ونوصي باستصداره في أول جلسة تسوية، فهو يحوّل الملف من دعوى إثبات إلى دعوى تنفيذ.</p>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide" id="s6">
+    <span class="snum">٠٦</span><span class="brand">المخاطر</span>
+    <h2>تقدير صريح: أين نقف قوةً وضعفًا</h2>
+    <div class="grid g2">
+      <div class="card">
+        <h3>نقاط القوة</h3>
+        <p>• عقد ومستندات تنفيذ مكتملة.<br>• سداد جزئي يقطع إنكار الدين.<br>• مدين تجاري له نشاط قائم وأصول يمكن الحجز عليها.<br>• لا يوجد نزاع فني على جودة التوريد.</p>
+      </div>
+      <div class="card">
+        <h3>نقاط الضعف</h3>
+        <p>• تأخر الإجراء قرابة ١٨ شهرًا أضعف الموقف التفاوضي.<br>• احتمال منازعة المدين في الفائدة أمام القضاء.<br>• ملاءة المدين غير مؤكدة — قد تحتاج المطالبة إلى ضمانات تنفيذ.</p>
+      </div>
+    </div>
+    <div style="margin-top:clamp(18px,2.6vw,28px)">
+      <p style="margin:0 0 4px;font-size:.86rem;color:var(--muted)">السيناريوهات المتوقعة</p>
+      <div class="grid g3" style="gap:14px">
+        <div><div style="display:flex;justify-content:space-between;font-size:.9rem"><span>حكم لصالح العميل</span><b style="color:var(--good)">٧٠٪</b></div><div class="bar"><i style="width:70%"></i></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:.9rem"><span>تسوية جزئية</span><b style="color:var(--warn)">٢٠٪</b></div><div class="bar"><i style="width:20%"></i></div></div>
+        <div><div style="display:flex;justify-content:space-between;font-size:.9rem"><span>رفض أو إعسار</span><b style="color:var(--bad)">١٠٪</b></div><div class="bar"><i style="width:10%"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide" id="s7">
+    <span class="snum">٠٧</span><span class="brand">الطلبات</span>
+    <h2>ما نطلبه تحديدًا</h2>
+    <table>
+      <thead><tr><th>البند</th><th>المبلغ (ج.م)</th><th>الأساس</th></tr></thead>
+      <tbody>
+        <tr><td>أصل الدين المتبقي</td><td style="font-variant-numeric:tabular-nums">١٬٢٤٠٬٠٠٠</td><td>قيمة الفاتورة ١١٨٧ بعد خصم السداد الجزئي</td></tr>
+        <tr><td>الفائدة التأخيرية</td><td style="font-variant-numeric:tabular-nums">١٣٬٠٠٠ <span style="color:var(--muted);font-size:.85em">تقديري</span></td><td>٥٪ سنويًا من تاريخ الإنذار ١٤/٩/٢٠٢٥</td></tr>
+        <tr><td>التعويض عن الضرر</td><td style="font-variant-numeric:tabular-nums">يُقدَّر</td><td>أضرار التأخر في التدفق النقدي — تُطلب عند توافر مستنداتها</td></tr>
+        <tr><td>المصاريف والأتعاب</td><td style="font-variant-numeric:tabular-nums">بحسب الحكم</td><td>مصاريف الدعوى وما تقضيه المحكمة</td></tr>
+        <tr><td><b style="color:var(--cream)">إجمالي المطالبة الآن</b></td><td style="font-variant-numeric:tabular-nums"><b style="color:var(--brass)">١٬٢٥٣٬٠٠٠</b></td><td>قبل التعويض والمصاريف</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide" id="s8">
+    <span class="snum">٠٨</span><span class="brand">البدائل</span>
+    <h2>ثلاثة مسارات، وثمن كل مسار</h2>
+    <table>
+      <thead><tr><th>المسار</th><th>المدة المتوقعة</th><th>الاسترداد المتوقع</th><th>التكلفة</th><th>متى نختاره</th></tr></thead>
+      <tbody>
+        <tr><td>تسوية ودية بضمان</td><td>٣ – ٦ أشهر</td><td>٨٥٪ فورًا</td><td>منخفضة</td><td>إذا ظهرت مرونة من المدين أو تعثّر مؤقت</td></tr>
+        <tr><td>قضاء</td><td>١٨ – ٣٠ شهرًا</td><td>٧٠٪ بعد الحكم</td><td>متوسطة</td><td>إذا رفض المدين التفاوض أو أنكر الدين</td></tr>
+        <tr><td>أمر أداء / إجراء تحفظي</td><td>٢ – ٤ أشهر</td><td>يعتمد على المستندات</td><td>منخفضة</td><td>إذا كانت المستندات مكتملة وموقّعة</td></tr>
+      </tbody>
+    </table>
+    <p class="note" style="margin-top:18px"><b>توصيتنا:</b> مسار مزدوج — فتح تفاوض مسنود بإنذار وإجراء تحفظي في الوقت نفسه. التفاوض بلا إجراء يطيل المماطلة، والإجراء بلا تفاوض يستهلك سنة كاملة قبل أي تحصيل.</p>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide" id="s9">
+    <span class="snum">٠٩</span><span class="brand">خطة العمل</span>
+    <h2>أربع مراحل، وموعد لكل مرحلة</h2>
+    <ol class="steps">
+      <li><b>تثبيت المستندات (أسبوع):</b> تجميع الأصول، مطابقة الفاتورة، واستخراج كشف الحساب البنكي بشهادة من البنك.</li>
+      <li><b>إنذار تفاوضي (أسبوعان):</b> إنذار جديد يحدد المبلغ والفائدة ومهلة ١٥ يومًا، مع عرض تسوية بجدول سداد.</li>
+      <li><b>إجراء تحفظي (شهر):</b> حجز ما للمدين لدى الغير أو تحفظ على أصول، بحسب ما تسمح به المستندات.</li>
+      <li><b>رفع الدعوى (عند انقضاء المهلة):</b> مطالبة بالمبلغ والفائدة والمصاريف، مع طلب شمول الحكم بالنفاذ المعجل حيث يجوز.</li>
+    </ol>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide" id="s10">
+    <span class="snum">١٠</span><span class="brand">التكاليف</span>
+    <h2>ما سيكلفه الملف — بأرقام لا بوعود</h2>
+    <div class="grid g3">
+      <div class="card"><h3>رسوم ومصاريف</h3><p>رسوم الدعوى تُحسب على قيمة المطالبة، وتُسترد بحسب ما يقضيه الحكم. تقدير الملف: ٦٬٠٠٠ – ١٢٬٠٠٠ ج.م.</p></div>
+      <div class="card"><h3>أتعاب</h3><p>تُتفق على دفعتين: عند رفع الدعوى وعند صدور الحكم — أو نسبة من المحصَّل في مسار التسوية.</p></div>
+      <div class="card"><h3>تكلفة الانتظار</h3><p>كل شهر تأخير يضيف فائدة ٥٪ سنويًا على المبلغ، لكنه يرفع احتمال الإعسار — الانتظار ليس مجانيًا.</p></div>
+    </div>
+    <p class="note" style="margin-top:clamp(16px,2.4vw,26px)"><b>المقارنة العادلة:</b> تسوية بخصم ١٥٪ تُحصّل نحو ١٬٠٥٤٬٠٠٠ ج.م خلال ٦ أشهر، بينما حكم بمليون وربع بعد ٢٤ شهرًا قد يصل إلى نفس النتيجة بعد خصم الوقت والتكلفة.</p>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide" id="s11">
+    <span class="snum">١١</span><span class="brand">الافتراضات</span>
+    <h2>ما يقوم عليه هذا العرض</h2>
+    <div class="grid g2">
+      <div class="card"><h3>افتراضات قانونية</h3><p>صحة توقيع العقد من الطرفين، وعدم وجود ملاحق أو تعديلات لم تُقدَّم لنا، وعدم صدور حكم أو تسوية سابقة في الموضوع نفسه.</p></div>
+      <div class="card"><h3>افتراضات واقعية</h3><p>أن الشحنة سُلّمت مطابقة للمواصفات، وأنه لا يوجد نزاع جودة معلّق، وأن المدين ما زال قائمًا وله أصول ظاهرة.</p></div>
+    </div>
+    <p class="note" style="margin-top:18px"><b>تحفّظ:</b> هذا العرض رأي قانوني مبدئي مبني على المستندات المتاحة حتى تاريخه، ويُعاد تقييمه إذا ظهر مستند جديد أو تغيّرت حالة المدين المالية.</p>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide" id="s12">
+    <span class="snum">١٢</span><span class="brand">الخطوات التالية</span>
+    <h2>القرار المطلوب من مجلس الإدارة</h2>
+    <ol class="steps">
+      <li><b>اعتماد المسار المزدوج:</b> تفاوض مسنود بإجراء تحفظي، بحد أدنى للتسوية لا يقل عن ٨٥٪ من أصل الدين.</li>
+      <li><b>تفويض التوقيع:</b> من يمثّل الشركة في محضر التسوية إن تمّت.</li>
+      <li><b>تسليم المستندات:</b> أصول العقد والفاتورة ومحضر الاستلام وكشف الحساب خلال أسبوع.</li>
+    </ol>
+    <div class="grid g2" style="margin-top:clamp(20px,3vw,32px)">
+      <div class="card"><h3>إن اعتمدتم التفاوض</h3><p>يبدأ الإنذار خلال ٤٨ ساعة، وتصلكم مسودة التسوية قبل إرسالها للمدين.</p></div>
+      <div class="card"><h3>إن اعتمدتم التقاضي</h3><p>تُجهَّز صحيفة الدعوى ومستنداتها خلال أسبوعين من استلام الأصول.</p></div>
+    </div>
+    <p style="margin-top:clamp(18px,2.6vw,28px);font-size:.8rem;color:var(--muted)">عيّنة توضيحية أُعدّت لبيان المستوى — الأسماء والأرقام افتراضية، وليست استشارة قانونية ولا تصلح للاستناد إليها في واقعة بعينها.</p>
+  </section>
+
+</main>
+
+<p class="hint">استخدم ↑ ↓ أو اسحب للتنقل بين الشرائح</p>
+
+<script>
+  (function(){
+    var deck = document.getElementById('deck');
+    var slides = Array.prototype.slice.call(document.querySelectorAll('.slide'));
+    var dots = Array.prototype.slice.call(document.querySelectorAll('.dots a'));
+    function mark(){
+      var top = deck.scrollTop, best = 0, dist = Infinity;
+      slides.forEach(function(s, i){
+        var d = Math.abs(s.offsetTop - top);
+        if (d < dist){ dist = d; best = i; }
+      });
+      dots.forEach(function(a, i){ a.classList.toggle('on', i === best); });
+    }
+    deck.addEventListener('scroll', mark, {passive:true});
+    document.addEventListener('keydown', function(e){
+      var top = deck.scrollTop, best = 0, dist = Infinity;
+      slides.forEach(function(s,i){ var d = Math.abs(s.offsetTop - top); if (d < dist){dist=d; best=i;} });
+      if (e.key === 'ArrowDown' || e.key === 'PageDown' || e.key === ' '){
+        e.preventDefault(); var n = slides[Math.min(best+1, slides.length-1)]; if (n) n.scrollIntoView({behavior:'smooth'});
+      } else if (e.key === 'ArrowUp' || e.key === 'PageUp'){
+        e.preventDefault(); var p = slides[Math.max(best-1, 0)]; if (p) p.scrollIntoView({behavior:'smooth'});
+      }
+    });
+    mark();
+  })();
+</script>
+</body>
+</html>
