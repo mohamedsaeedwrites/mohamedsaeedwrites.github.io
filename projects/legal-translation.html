@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ترجمة قانونية ثنائية اللغة — عيّنة توضيحية</title>
+<meta name="description" content="نموذج ترجمة قانونية من العربية إلى الإنجليزية: بنود عقد توريد، مسرد مصطلحات، وقرارات ترجمة موثّقة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Cairo:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FAF8F3;
+  --card:#FFFFFF;
+  --ink:#132436;
+  --ink-soft:#3C4B5C;
+  --muted:#6B7887;
+  --line:#E2DED4;
+  --brass:#A47B35;
+  --brass-soft:#F3EBDC;
+  --green:#1F5C46;
+  --green-soft:#E7F0EA;
+  --shadow:0 1px 2px rgba(19,36,54,.05),0 8px 28px rgba(19,36,54,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Noto Naskh Arabic",serif;font-size:18px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4,.ui{font-family:"Cairo",system-ui,sans-serif;line-height:1.35;font-weight:700}
+.en{font-family:"Inter",system-ui,sans-serif;direction:ltr;text-align:left;font-size:15.5px;line-height:1.75;color:var(--ink-soft)}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* top bar */
+.bar{border-bottom:1px solid var(--line);background:rgba(250,248,243,.92);backdrop-filter:blur(8px);position:sticky;top:0;z-index:20}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:58px;padding-top:8px;padding-bottom:8px}
+.brandmark{display:flex;align-items:center;gap:10px;font-family:"Cairo",sans-serif;font-weight:700;font-size:15px}
+.seal{width:26px;height:26px;border:1.5px solid var(--brass);border-radius:50%;display:grid;place-items:center;color:var(--brass);font-size:12px;font-family:"Cairo",sans-serif}
+.tag{font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--brass);background:var(--brass-soft);border:1px solid #E8D9BE;border-radius:999px;padding:5px 12px;white-space:nowrap}
+
+/* hero */
+.hero{padding:44px 0 30px}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:start}
+.kicker{font-family:"Cairo",sans-serif;font-size:13px;letter-spacing:.02em;color:var(--brass);margin:0 0 10px}
+h1{font-size:clamp(30px,4.2vw,52px);margin:0 0 14px;letter-spacing:-.01em}
+h1 span{color:var(--brass)}
+.lead{font-size:19px;color:var(--ink-soft);margin:0 0 22px;max-width:56ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px;padding:0;list-style:none}
+.stats li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-family:"Cairo",sans-serif;font-size:13.5px;color:var(--ink-soft);box-shadow:var(--shadow)}
+.stats b{display:block;font-size:22px;color:var(--ink);line-height:1.2}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:"Cairo",sans-serif;font-size:14.5px;font-weight:700;padding:12px 20px;border-radius:10px;text-decoration:none;border:1px solid var(--ink)}
+.btn.solid{background:var(--ink);color:#fff}
+.btn.ghost{background:transparent;color:var(--ink)}
+
+/* sample card on hero */
+.preview{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:var(--shadow)}
+.preview h4{margin:0 0 4px;font-size:13px;color:var(--muted);font-weight:600}
+.preview .pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:12px;border-top:1px dashed var(--line);padding-top:14px}
+.preview .pair>div{min-width:0}
+.preview .ar-s{font-size:15px;line-height:1.8}
+.preview .en-s{font-family:"Inter",sans-serif;direction:ltr;text-align:left;font-size:12.5px;line-height:1.7;color:var(--ink-soft)}
+.preview .lbl{font-family:"Cairo",sans-serif;font-size:11px;color:var(--muted);display:block;margin-bottom:4px}
+mark{background:linear-gradient(transparent 58%,#F2DFAF 58%);color:inherit;padding:0 2px}
+
+/* section shell */
+section{padding:34px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-bottom:18px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.sec-head h2{margin:0;font-size:clamp(21px,2.4vw,28px)}
+.sec-head p{margin:0;color:var(--muted);font-size:14px;font-family:"Cairo",sans-serif}
+
+/* clause pairs */
+.doc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+.doc-head{display:grid;grid-template-columns:1fr 1fr;background:#F4F1EA;border-bottom:1px solid var(--line);font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--muted);letter-spacing:.02em}
+.doc-head div{padding:10px 22px}
+.doc-head div:last-child{border-right:1px solid var(--line)}
+.clause{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+.clause:last-child{border-bottom:none}
+.clause>div{padding:22px 24px;min-width:0}
+.clause .ar{border-left:1px solid var(--line)}
+.clause .ar h3{margin:0 0 8px;font-size:15px;color:var(--brass);font-family:"Cairo",sans-serif;display:flex;gap:8px;align-items:baseline}
+.clause .ar h3 em{font-style:normal;color:var(--muted);font-size:12px}
+.clause .ar p{margin:0;font-size:16.5px;line-height:1.95}
+.clause .tr .en-h{font-family:"Cairo",sans-serif;font-size:12px;color:var(--muted);margin:0 0 6px;direction:rtl;text-align:right}
+.term{border-bottom:1.5px dotted var(--brass);cursor:help}
+
+/* glossary */
+.tbl-wrap{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:660px}
+th,td{padding:12px 16px;text-align:right;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+th{background:#F4F1EA;font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--muted);font-weight:600;letter-spacing:.02em;position:sticky;top:0}
+tbody tr:last-child td{border-bottom:none}
+td.en-cell{font-family:"Inter",sans-serif;direction:ltr;text-align:left;font-size:13.5px;color:var(--ink-soft)}
+td.why{font-size:13.5px;color:var(--muted)}
+tr:nth-child(even) td{background:#FCFBF7}
+
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:var(--shadow);position:relative}
+.note .num{font-family:"Cairo",sans-serif;font-size:12px;color:#fff;background:var(--brass);width:24px;height:24px;border-radius:7px;display:grid;place-items:center;margin-bottom:10px}
+.note h4{margin:0 0 6px;font-size:16px}
+.note p{margin:0;font-size:15px;color:var(--ink-soft);line-height:1.85}
+.note code{font-family:"Inter",monospace;font-size:13px;background:var(--brass-soft);padding:1px 6px;border-radius:5px;direction:ltr;display:inline-block}
+
+/* principles strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:8px}
+.strip div{background:var(--green-soft);border:1px solid #D3E3D9;border-radius:14px;padding:18px 20px}
+.strip h4{margin:0 0 4px;font-size:15px;color:var(--green)}
+.strip p{margin:0;font-size:14px;color:var(--ink-soft);line-height:1.75}
+
+/* callout */
+.callout{background:#FFF8E9;border:1px solid #EBD9B4;border-radius:14px;padding:18px 22px;display:flex;gap:14px;align-items:flex-start}
+.callout strong{font-family:"Cairo",sans-serif;font-size:14.5px;color:#7A5C2E}
+.callout p{margin:4px 0 0;font-size:15px;color:var(--ink-soft)}
+
+/* footer */
+footer{border-top:1px solid var(--line);margin-top:24px;padding:26px 0 46px;color:var(--muted);font-size:13.5px;font-family:"Cairo",sans-serif}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+@media(max-width:900px){
+  .hero .grid{grid-template-columns:1fr;gap:26px}
+  .notes{grid-template-columns:1fr}
+  .strip{grid-template-columns:1fr}
+  .doc-head{grid-template-columns:1fr}
+  .doc-head div:last-child{display:none}
+  .clause{grid-template-columns:1fr}
+  .clause .ar{border-left:none;border-bottom:1px solid var(--line);background:#FCFBF7}
+}
+@media(max-width:520px){
+  body{font-size:17px}
+  .bar .wrap{min-height:50px;gap:8px}
+  .brandmark{font-size:13px;white-space:nowrap}
+  .hide-sm{display:none}
+  .tag{font-size:11px;padding:4px 9px}
+  .wrap{padding:0 16px}
+  .hero{padding:28px 0 20px}
+  .clause>div{padding:18px 16px}
+  .preview .pair{grid-template-columns:1fr}
+  th,td{padding:10px 12px;font-size:14px}
+  table{min-width:0}
+  thead{display:none}
+  tbody tr{display:block;border-bottom:1px solid var(--line);padding:12px 14px}
+  tbody tr:last-child{border-bottom:none}
+  tbody td{display:block;border:none;padding:1px 0;text-align:right;background:transparent!important}
+  tbody td:first-child{font-family:"Cairo",sans-serif;font-weight:700;font-size:15px}
+  tbody td.en-cell{font-size:13px;color:var(--brass);padding-bottom:6px}
+  tbody td.why{font-size:13px;line-height:1.7}
+  .tbl-wrap{overflow:visible}
+  footer{padding-bottom:90px}
+}
+@media print{
+  @page{size:A4 portrait;margin:13mm}
+  body{background:#fff;font-size:10.5pt;line-height:1.65}
+  .bar,.cta,.preview,.strip{display:none!important}
+  .hero{padding:0 0 8pt}
+  h1{font-size:26pt;margin-bottom:6pt}
+  .lead{font-size:11pt;margin-bottom:10pt}
+  .stats li{padding:5pt 9pt}
+  .stats b{font-size:14pt}
+  .doc,.tbl-wrap,.note{box-shadow:none;break-inside:auto}
+  section{padding:8pt 0}
+  .sec-head{break-after:avoid}
+  .clause,.note{break-inside:avoid}
+  .clause>div{padding:10pt 12pt}
+  .doc-head{grid-template-columns:1fr 1fr!important}
+  .doc-head div:last-child{display:block!important}
+  .clause{grid-template-columns:1fr 1fr!important}
+  .clause .ar{border-left:1px solid var(--line)!important;border-bottom:none!important;background:transparent!important}
+  .notes{grid-template-columns:1fr 1fr!important}
+  .strip{display:none!important}
+  .doc-head div:first-child{grid-column:2;grid-row:1}
+  .doc-head div:last-child{grid-column:1;grid-row:1}
+  .clause .ar{grid-column:1;grid-row:1}
+  .clause .tr{grid-column:2;grid-row:1}
+  .clause .ar p{font-size:11pt;line-height:1.7}
+  footer{padding-bottom:0}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="brandmark"><span class="seal">م</span> محمد سعيد<span class="hide-sm"> — ترجمة قانونية وصياغة</span></div>
+    <span class="tag">عيّنة توضيحية · نصوص وأسماء افتراضية</span>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">خدمة الترجمة القانونية · عربي ← إنجليزي</p>
+      <h1>ترجمة تُقرأ كأنها <span>كُتبت بالإنجليزية</span> أصلًا</h1>
+      <p class="lead">بنود عقد توريد مترجمة بندًا ببند: النص العربي في عمود، والإنجليزي في المقابل، ومعه مسرد مصطلحات وقرارات ترجمة مكتوبة السبب — لأن العميل لا يشتري كلمات، بل يشتري نصًا يصمد أمام محكمة أو طرف أجنبي.</p>
+      <ul class="stats">
+        <li><b>٧</b> بنود مترجمة</li>
+        <li><b>١٦</b> مصطلحًا في المسرد</li>
+        <li><b>٥</b> قرارات ترجمة موثّقة</li>
+        <li><b>٢٤–٤٨</b> ساعة تسليم</li>
+      </ul>
+      <div class="cta">
+        <a class="btn solid" href="#doc">اقرأ النموذج</a>
+        <a class="btn ghost" href="#glossary">المسرد والمصطلحات</a>
+      </div>
+    </div>
+    <aside class="preview">
+      <h4>مثال من المتن</h4>
+      <div class="pair">
+        <div>
+          <span class="lbl">العربية — الأصل</span>
+          <p class="ar-s" style="margin:0">«يُعد السداد في الأجل المتفق عليه <mark>جوهرًا</mark> في هذا العقد، ويُحق للمشتري الفسخ عند التأخر عن السداد.»</p>
+        </div>
+        <div>
+          <span class="lbl">English</span>
+          <p class="en-s" style="margin:0">“Payment within the agreed period shall be <mark>of the essence</mark> of this Contract, and the Buyer may terminate in the event of late payment.”</p>
+        </div>
+      </div>
+      <p style="margin:12px 0 0;font-size:12.5px;color:var(--muted);font-family:'Cairo',sans-serif">«جوهر في العقد» ليست «essential» فحسب؛ الصيغة الاصطلاحية في القانون الإنجليزي هي <span dir="ltr" style="font-family:Inter,sans-serif">of the essence</span>، وهي التي تُفعّل حق الفسخ.</p>
+    </aside>
+  </div>
+</header>
+
+<section id="doc">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>النموذج: عقد توريد صناعي — سبعة بنود</h2>
+      <p>النص العربي على اليمين · الترجمة الإنجليزية على اليسار</p>
+    </div>
+
+    <div class="doc">
+      <div class="doc-head">
+        <div>English translation</div>
+        <div>النص العربي (الأصل)</div>
+      </div>
+
+      <div class="clause">
+        <div class="tr">
+          <p class="en-h">البند الأول — التعريفات</p>
+          <p class="en"><b>Clause 1 — Definitions.</b> In this Contract, unless the context otherwise requires, the following words and expressions shall have the meanings set out beside them: “Supplier” means the company named at the head of this Contract; “Buyer” means the party contracting to purchase the Goods; “Goods” means the items specified in Schedule (A); “Day” means a full working day commencing at 8:00 a.m. and ending at 4:00 p.m.</p>
+        </div>
+        <div class="ar">
+          <h3>البند الأول <em>التعريفات</em></h3>
+          <p>يُقصد بالألفاظ والعبارات الآتية، أينما وردت في هذا العقد، المعاني المبينة قرين كل منها: «المورد»: الشركة المذكورة في صدر هذا العقد؛ «المشتري»: الجهة المتعاقدة على شراء البضاعة؛ «البضاعة»: الأصناف المبينة في الملحق (أ)؛ «اليوم»: يوم عمل كامل يبدأ في الثامنة صباحًا وينتهي في الرابعة عصرًا.</p>
+        </div>
+      </div>
+
+      <div class="clause">
+        <div class="tr">
+          <p class="en-h">البند الثاني — محل العقد</p>
+          <p class="en"><b>Clause 2 — Subject Matter.</b> The Supplier shall supply the Goods in accordance with the technical specifications agreed in Schedule (A), in the quantities and by the delivery dates set out in Schedule (B), delivered at the Buyer’s warehouse gate.</p>
+        </div>
+        <div class="ar">
+          <h3>البند الثاني <em>محل العقد</em></h3>
+          <p>يلتزم المورد بتوريد البضاعة وفق المواصفات الفنية المتفق عليها في الملحق (أ)، وبالكميات ومواعيد التسليم المبينة في الملحق (ب)، وذلك <span class="term" title="delivered at the Buyer’s warehouse gate — تسليم عند باب المخزن، وليست DDP">تسليم باب مخازن المشتري</span>.</p>
+        </div>
+      </div>
+
+      <div class="clause">
+        <div class="tr">
+          <p class="en-h">البند الثالث — الثمن والسداد</p>
+          <p class="en"><b>Clause 3 — Price and Payment.</b> The price of the Goods shall be paid within thirty (30) days of receipt of the invoice together with the complete shipping documents. Payment within the agreed period shall be <b>of the essence</b> of this Contract.</p>
+        </div>
+        <div class="ar">
+          <h3>البند الثالث <em>الثمن والسداد</em></h3>
+          <p>يُسدد ثمن البضاعة خلال ثلاثين يومًا من تاريخ استلام الفاتورة ومستندات الشحن كاملة، ويُعد السداد في الأجل المتفق عليه <span class="term" title="of the essence — صيغة اصطلاحية تُفعّل حق الفسخ">جوهرًا</span> في هذا العقد.</p>
+        </div>
+      </div>
+
+      <div class="clause">
+        <div class="tr">
+          <p class="en-h">البند الرابع — التأخير وغرامة التأخير</p>
+          <p class="en"><b>Clause 4 — Delay and Liquidated Damages.</b> If the Supplier fails to deliver by the agreed delivery dates, the Supplier shall pay <b>liquidated damages</b> of 0.5% of the value of the delayed Goods for each week of delay, up to a maximum of 10% of the total Contract value, without prejudice to the Buyer’s right to terminate this Contract and to claim compensation.</p>
+        </div>
+        <div class="ar">
+          <h3>البند الرابع <em>التأخير وغرامة التأخير</em></h3>
+          <p>إذا تأخر المورد عن مواعيد التسليم المتفق عليها، التزم بغرامة تأخير تُقدَّر بنسبة ٠٫٥٪ من قيمة البضاعة المتأخرة عن كل أسبوع تأخير، بما لا يتجاوز ١٠٪ من إجمالي قيمة العقد، وذلك دون إخلال بحق المشتري في الفسخ والمطالبة بالتعويض.</p>
+        </div>
+      </div>
+
+      <div class="clause">
+        <div class="tr">
+          <p class="en-h">البند الخامس — الضمان</p>
+          <p class="en"><b>Clause 5 — Warranty.</b> The Supplier warrants that the Goods are fit for their intended purpose and free from manufacturing defects for a period of twelve (12) months from the date of receipt, and undertakes to replace any defective item within fifteen (15) days of written notification.</p>
+        </div>
+        <div class="ar">
+          <h3>البند الخامس <em>الضمان</em></h3>
+          <p>يضمن المورد صلاحية البضاعة للغرض المخصص لها وسلامتها من العيوب الصناعية لمدة اثني عشر شهرًا من تاريخ الاستلام، ويلتزم باستبدال ما يظهر به عيب خلال مدة أقصاها خمسة عشر يومًا من <span class="term" title="written notification — الإخطار الكتابي">إخطاره كتابةً</span>.</p>
+        </div>
+      </div>
+
+      <div class="clause">
+        <div class="tr">
+          <p class="en-h">البند السادس — الفسخ</p>
+          <p class="en"><b>Clause 6 — Termination.</b> Either party may terminate this Contract by thirty (30) days’ prior written notice, without recourse to the courts, if the other party commits a <b>material breach</b> of its obligations and fails to remedy that breach within fifteen (15) days of written notice to that effect.</p>
+        </div>
+        <div class="ar">
+          <h3>البند السادس <em>الفسخ</em></h3>
+          <p>يجوز لكل من الطرفين فسخ العقد بإخطار كتابي مسبق مدته ثلاثون يومًا، دون حاجة إلى حكم قضائي، إذا أخل الطرف الآخر <span class="term" title="material breach — الإخلال الجوهري، وليس أي إخلال">إخلالًا جوهريًا</span> بالتزاماته ولم يزل الإخلال خلال خمسة عشر يومًا من إنذاره كتابةً.</p>
+        </div>
+      </div>
+
+      <div class="clause">
+        <div class="tr">
+          <p class="en-h">البند السابع — القانون الواجب التطبيق وتسوية المنازعات</p>
+          <p class="en"><b>Clause 7 — Governing Law and Dispute Resolution.</b> This Contract shall be governed by the laws of Egypt. Disputes arising out of or in connection with it shall first be referred to amicable settlement within sixty (60) days of their arising; failing such settlement, the dispute shall be referred to the Cairo Regional Centre for International Commercial Arbitration (CRCICA).</p>
+        </div>
+        <div class="ar">
+          <h3>البند السابع <em>القانون الواجب التطبيق وتسوية المنازعات</em></h3>
+          <p>يخضع هذا العقد لأحكام القانون المصري، وتُسوَّى المنازعات الناشئة عنه أو المتصلة به بالطرق الودية خلال ستين يومًا من نشوئها، فإن تعذّرت التسوية أُحيل النزاع إلى مركز القاهرة الإقليمي للتحكيم التجاري الدولي.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="glossary">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>مسرد المصطلحات</h2>
+      <p>المصطلح ثابت في النص كله — لا مرادفات متبادلة</p>
+    </div>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>العربية</th><th>English</th><th>لماذا هذا الاختيار</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>العقد شريعة المتعاقدين</td><td class="en-cell">pacta sunt servanda</td><td class="why">الترجمة الحرفية لا تعني شيئًا للقارئ الإنجليزي؛ الصيغة اللاتينية هي المصطلح المتعارف عليه.</td></tr>
+          <tr><td>حسن النية</td><td class="en-cell">good faith</td><td class="why">مصطلح مستقر في القانون المدني المصري وفي الممارسة الدولية.</td></tr>
+          <tr><td>غرامة تأخير</td><td class="en-cell">liquidated damages</td><td class="why">ليست penalty؛ فـpenalty غير قابلة للتنفيذ في القانون الإنجليزي، والمقصود هنا تعويض اتفاقي مقدَّر سلفًا.</td></tr>
+          <tr><td>تعويض اتفاقي</td><td class="en-cell">agreed compensation</td><td class="why">تمييزًا عن التعويض القضائي الذي يقدّره القاضي.</td></tr>
+          <tr><td>جوهر في العقد</td><td class="en-cell">of the essence</td><td class="why">صيغة اصطلاحية تُفعّل حق الفسخ عند الإخلال؛ «essential» وحدها لا تؤدي المعنى القانوني.</td></tr>
+          <tr><td>إخلال جوهري</td><td class="en-cell">material breach</td><td class="why">«substantial breach» تُستخدم أيضًا، لكن material هي الأوسع قبولًا في العقود التجارية.</td></tr>
+          <tr><td>الفسخ</td><td class="en-cell">termination</td><td class="why">ليست rescission: الفسخ هنا إنهاء للمستقبل، وrescission يُبطل العقد من أصله.</td></tr>
+          <tr><td>محل العقد</td><td class="en-cell">subject matter</td><td class="why">«object of the contract» ترجمة حرفية تُقرأ غريبة في العقود الإنجليزية.</td></tr>
+          <tr><td>تسليم باب المخازن</td><td class="en-cell">delivered at the warehouse gate</td><td class="why">تحديد مكان التسليم بدقة بدل استيراد مصطلح Incoterms لم يذكره الأصل.</td></tr>
+          <tr><td>مستندات الشحن</td><td class="en-cell">shipping documents</td><td class="why">تشمل بوليصة الشحن والفاتورة وقائمة التعبئة، فتُترك جمعًا كما في الأصل.</td></tr>
+          <tr><td>إنذار رسمي</td><td class="en-cell">formal notice</td><td class="why">«official warning» تُقرأ إنذارًا إداريًا، والمعنى هنا إخطار قانوني ملزم.</td></tr>
+          <tr><td>على يد محضر</td><td class="en-cell">served by a bailiff</td><td class="why">ليست «by a recorder»؛ المحضر هنا موظف إعلان قضائي.</td></tr>
+          <tr><td>أمر أداء</td><td class="en-cell">order for payment</td><td class="why">الإجراء المصري المعروف، ويُقابله في الشرح الإنجليزي summary judgment بحسب السياق.</td></tr>
+          <tr><td>شرط تحكيم</td><td class="en-cell">arbitration clause</td><td class="why">مصطلح ثابت لا يُستبدل بـ«arbitration condition».</td></tr>
+          <tr><td>القوة القاهرة</td><td class="en-cell">force majeure</td><td class="why">مصطلح فرنسي مستقر في الإنجليزية القانونية، ولا يُترجم إلى «act of God».</td></tr>
+          <tr><td>تسوية ودية</td><td class="en-cell">amicable settlement</td><td class="why">المصطلح المعتاد في بنود فض المنازعات قبل التحكيم.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>قرارات ترجمة موثّقة</h2>
+      <p>كل قرار ومعه سببه — لأن العميل قد يُسأل عنه</p>
+    </div>
+    <div class="notes">
+      <article class="note">
+        <div class="num">١</div>
+        <h4>«غرامة تأخير» ← <code>liquidated damages</code></h4>
+        <p>الترجمة الشائعة <code>penalty</code> تُفسد البند: في القانون الإنجليزي الشرط الجزائي بوصفه عقوبة غير قابل للتنفيذ، بينما <code>liquidated damages</code> تعويض مقدَّر سلفًا قابل للتنفيذ. الفرق ليس لغويًا بل يمسّ صحة البند نفسه.</p>
+      </article>
+      <article class="note">
+        <div class="num">٢</div>
+        <h4>«جوهر في العقد» ← <code>of the essence</code></h4>
+        <p>صيغة اصطلاحية في القانون الإنجليزي تُعطي المدين مهلة محددة وتُفعّل الفسخ عند تجاوزها. ترجمتها إلى <code>essential</code> تُفقد البند أثره العملي، فيصبح وصفًا لا جزاءً.</p>
+      </article>
+      <article class="note">
+        <div class="num">٣</div>
+        <h4>«الفسخ» ← <code>termination</code> لا <code>rescission</code></h4>
+        <p>الفسخ في النص يُنهي العقد بالنسبة للمستقبل مع بقاء آثاره السابقة، وهو ما يقابله <code>termination</code>. أما <code>rescission</code> فتُبطل العقد من أصله وتُعيد الطرفين إلى ما قبل التعاقد.</p>
+      </article>
+      <article class="note">
+        <div class="num">٤</div>
+        <h4>الأرقام والتواريخ</h4>
+        <p>تُحوَّل الأرقام العربية الهندية (٠٫٥٪) إلى صيغتها الدولية (0.5%)، ويُكتب التاريخ بالإنجليزية مع الحفاظ على التقويم الميلادي: <code>18 May 2025</code>. المبالغ تُكتب رقمًا وكلمة عند أول ذكر في المستند.</p>
+      </article>
+      <article class="note">
+        <div class="num">٥</div>
+        <h4>أسماء الجهات والمراكز</h4>
+        <p>تُنقل أسماء الجهات بالنقحرة المعتمدة، ويُذكر الاسم الرسمي بين قوسين في أول مرة: <code>Cairo Regional Centre for International Commercial Arbitration (CRCICA)</code>، ثم يُكتفى بالاختصار بعد ذلك.</p>
+      </article>
+      <article class="note">
+        <div class="num">٦</div>
+        <h4>التنسيق يتبع الأصل</h4>
+        <p>ترقيم البنود وعناوينها وترتيب الملاحق تبقى كما هي، حتى يسهل على الطرفين الإحالة إلى «البند الرابع» في أي من النسختين دون لبس.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>ما تحصل عليه</h2>
+      <p>ثلاث قواعد ثابتة في كل ملف</p>
+    </div>
+    <div class="strip">
+      <div>
+        <h4>مصطلح واحد لكل مفهوم</h4>
+        <p>مسرد يُبنى قبل الترجمة ويُلتزم به من أول سطر لآخره، فلا يتغير المصطلح في منتصف المستند.</p>
+      </div>
+      <div>
+        <h4>صياغة ملزِمة لا حرفية</h4>
+        <p>تُترجم الوظيفة القانونية للبند لا كلماته؛ فالبند الذي لا يُنفَّذ في الإنجليزية لا قيمة له ولو كان «دقيقًا».</p>
+      </div>
+      <div>
+        <h4>ملف جاهز للتوقيع</h4>
+        <p>تسليم Word للتحرير وPDF للتوقيع، بتنسيق مطابق للأصل ومُرقَّم الصفحات والبنود.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="callout">
+      <div style="font-size:20px;line-height:1">⚖️</div>
+      <div>
+        <strong>حدود الترجمة</strong>
+        <p>الترجمة للإحاطة والاستخدام المهني، والنص العربي هو المعتمد عند التنازع ما لم يُتفق كتابةً على غير ذلك. هذه الصفحة عيّنة توضيحية: النصوص والأسماء والجهات افتراضية، وليست استشارة قانونية ولا نموذجًا تعاقديًا جاهزًا للتوقيع.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>محمد سعيد — ترجمة قانونية وصياغة عربية</span>
+    <span>عيّنة توضيحية · بيانات تجريبية · ديسمبر ٢٠٢٦</span>
+  </div>
+</footer>
+
+</body>
+</html>
