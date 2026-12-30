@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ورشة صياغة الخطاب الرسمي — عيّنة توضيحية</title>
+<meta name="description" content="أداة عربية لصياغة الخطاب الرسمي: اختار نوع الخطاب، املا البيانات، وخد نص جاهز بالترتيب الرسمي — مع تشريح الخطاب وقائمة فحص قبل الإرسال.">
+<meta property="og:title" content="ورشة صياغة الخطاب الرسمي — عيّنة توضيحية">
+<meta property="og:description" content="خمسة أنواع من الخطابات الرسمية، نص جاهز في ثانية، وتشريح كامل للخطاب مع قائمة فحص قبل الإرسال.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F4F2ED;
+  --paper:#FFFFFF;
+  --ink:#14202B;
+  --ink-soft:#3A4750;
+  --muted:#6E7883;
+  --line:#E0DDD4;
+  --accent:#1F4E6B;
+  --accent-2:#B4803A;
+  --accent-soft:#EAF1F6;
+  --shadow:0 1px 2px rgba(20,32,43,.06),0 10px 30px rgba(20,32,43,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic",serif;font-size:18px;line-height:1.85;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.ui,button,input,select,textarea{font-family:"Cairo",system-ui,sans-serif}
+h1,h2,h3,h4{font-weight:700;line-height:1.35;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.bar{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Cairo",sans-serif;font-weight:700;font-size:15px}
+.seal{width:28px;height:28px;border:1.5px solid var(--accent);color:var(--accent);border-radius:50%;display:grid;place-items:center;font-size:13px;flex:0 0 auto}
+.tag{font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--accent);background:var(--accent-soft);border:1px solid #CFE0EC;border-radius:999px;padding:5px 12px;white-space:nowrap}
+
+.hero{padding:48px 0 26px}
+.hero .kicker{font-family:"Cairo",sans-serif;font-size:13px;color:var(--accent);margin:0 0 12px;letter-spacing:.02em}
+h1{font-size:clamp(30px,4.4vw,52px);letter-spacing:-.01em;margin:0 0 16px}
+h1 em{font-style:normal;color:var(--accent-2)}
+.lead{font-size:19px;color:var(--ink-soft);margin:0 0 22px;max-width:62ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.stats li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-family:"Cairo",sans-serif;font-size:13.5px;color:var(--ink-soft);box-shadow:var(--shadow)}
+.stats b{display:block;font-size:22px;color:var(--ink);line-height:1.25}
+
+section{padding:34px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:22px}
+.sec-head h2{font-size:clamp(21px,2.6vw,29px)}
+.sec-head p{margin:0;font-family:"Cairo",sans-serif;font-size:13.5px;color:var(--muted)}
+
+/* ============ workshop ============ */
+.shop{display:grid;grid-template-columns:.92fr 1.08fr;gap:26px;align-items:start}
+.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:22px}
+.panel h3{font-size:15px;color:var(--muted);font-weight:600;margin:0 0 14px;letter-spacing:.02em}
+.types{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.types button{font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#FBF9F4;color:var(--ink-soft);cursor:pointer;transition:.15s}
+.types button:hover{border-color:#C9D6E0}
+.types button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+label{display:block;font-size:13px;font-weight:600;color:var(--ink-soft);margin:0 0 6px}
+.field{margin-bottom:14px}
+input[type=text],textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:15px;background:#FDFCFA;color:var(--ink);line-height:1.7}
+textarea{min-height:112px;resize:vertical}
+input[type=text]:focus,textarea:focus{outline:2px solid #BBD3E2;outline-offset:1px;border-color:#9FBBD0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hint{font-size:12px;color:var(--muted);font-family:"Cairo",sans-serif;margin:6px 0 0}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.btn{font-family:"Cairo",sans-serif;font-size:14px;font-weight:700;border-radius:10px;padding:11px 18px;border:1px solid var(--accent);background:var(--accent);color:#fff;cursor:pointer}
+.btn.ghost{background:#fff;color:var(--accent)}
+.btn:active{transform:translateY(1px)}
+.copy-note{font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--accent-2);min-height:18px;margin-top:8px}
+
+/* letter preview */
+.letter{background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:var(--shadow);padding:clamp(20px,3.4vw,38px);font-family:"Noto Naskh Arabic",serif;font-size:16.5px;line-height:2;color:var(--ink);position:relative;overflow:hidden}
+.letter::after{content:"عيّنة توضيحية";position:absolute;top:14px;left:16px;font-family:"Cairo",sans-serif;font-size:11px;color:#B9B2A3;border:1px dashed #DDD6C6;border-radius:6px;padding:2px 8px;background:#FCFAF5}
+.l-top{display:flex;justify-content:space-between;gap:14px;font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--muted);border-bottom:1px solid #EDE9E0;padding-bottom:10px;margin-bottom:16px}
+.l-to{margin:0 0 4px;font-weight:600}
+.l-meta{color:var(--muted);font-size:14px;margin:0 0 14px}
+.l-subject{font-family:"Cairo",sans-serif;font-size:14px;font-weight:700;background:#FBF7EE;border-right:3px solid var(--accent-2);padding:8px 12px;margin:0 0 16px;border-radius:4px}
+.l-salut{margin:0 0 12px;color:var(--ink-soft)}
+.l-body p{margin:0 0 12px}
+.l-sign{margin-top:20px;border-top:1px dashed #E7E1D4;padding-top:14px;font-size:15px}
+.l-sign b{display:block;font-size:17px}
+.l-sign span{color:var(--muted);font-size:13.5px;font-family:"Cairo",sans-serif}
+.l-attach{margin-top:12px;font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--muted)}
+
+/* anatomy */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.card .num{font-family:"Cairo",sans-serif;font-size:12px;font-weight:700;color:var(--accent-2);letter-spacing:.08em}
+.card h4{font-size:16.5px;margin:4px 0 6px}
+.card p{margin:0;font-size:14.5px;color:var(--ink-soft);line-height:1.75}
+.card code{font-family:"Cairo",sans-serif;font-size:12.5px;background:#F6F2E9;border:1px solid #EDE6D6;border-radius:5px;padding:1px 6px;color:#6A5A38;display:inline-block;margin-top:8px;direction:rtl}
+
+/* checklist */
+.check{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px 22px;box-shadow:var(--shadow)}
+.check label{display:flex;align-items:flex-start;gap:10px;font-size:15px;font-weight:400;color:var(--ink-soft);margin:0;cursor:pointer;font-family:"Noto Naskh Arabic",serif;line-height:1.7}
+.check input{margin-top:8px;accent-color:var(--accent);width:16px;height:16px;flex:0 0 auto}
+.check-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:14px;font-family:"Cairo",sans-serif;font-size:13.5px;color:var(--muted)}
+.bar-mini{height:6px;background:#EDE9E0;border-radius:99px;overflow:hidden;flex:1;max-width:260px}
+.bar-mini i{display:block;height:100%;width:0;background:var(--accent);transition:width .2s}
+
+/* before/after */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ba .card h4{font-size:14px;font-family:"Cairo",sans-serif;margin:0 0 10px;color:var(--muted);font-weight:600}
+.ba .bad{background:#FDF3F1;border-color:#F0DAD3;border-radius:8px;padding:10px 12px;font-size:14.5px;color:#8A4A38;margin:0 0 10px}
+.ba .good{background:#F1F6F3;border-color:#D6E6DC;border-radius:8px;padding:10px 12px;font-size:14.5px;color:#2C5B41;margin:0}
+.ba .why{font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--muted);margin:10px 0 0}
+
+.pdfcta{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(180deg,#FFFFFF,#FBF9F4);border:1px solid var(--line);border-radius:16px;padding:20px 24px;box-shadow:var(--shadow);margin-top:8px}
+.pdfcta p{margin:0;font-size:15px;color:var(--ink-soft)}
+.pdfcta a{font-family:"Cairo",sans-serif;font-size:14px;font-weight:700;color:#fff;background:var(--accent);border-radius:10px;padding:11px 18px;text-decoration:none;white-space:nowrap}
+
+footer{background:#fff;border-top:1px solid var(--line);margin-top:40px;padding:26px 0 34px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-family:"Cairo",sans-serif;font-size:13px;color:var(--muted)}
+footer b{color:var(--ink);font-weight:700}
+
+@media (max-width:900px){
+  .shop{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .check{grid-template-columns:1fr}
+  .ba{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:17px}
+  .brand{font-size:13px;white-space:nowrap}
+  .seal{width:24px;height:24px;font-size:11px}
+  .tag{font-size:11.5px;padding:4px 9px}
+  .wrap{padding:0 18px}
+  .hero{padding:34px 0 18px}
+  .grid3{grid-template-columns:1fr}
+  .two{grid-template-columns:1fr}
+  .letter{font-size:16px;line-height:1.95}
+  .stats li{padding:9px 13px;font-size:12.5px}
+  .stats b{font-size:19px}
+}
+@media print{
+  .bar,.hero,.types,.actions,.copy-note,.check,.grid3,.ba,.pdfcta,footer,section> .sec-head,.panel{display:none!important}
+  body{background:#fff}
+  .shop{display:block}
+  .letter{box-shadow:none;border:0;padding:0}
+  .letter::after{display:none}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="brand"><span class="seal">م</span> محمد سعيد · كتابة وصياغة</div>
+    <span class="tag">عيّنة توضيحية · بيانات تجريبية</span>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">ورشة صياغة · نموذج عمل</p>
+    <h1>خطاب رسمي يقرأه الموظف <em>لآخره</em> ويعرف المطلوب</h1>
+    <p class="lead">معظم الخطابات الرسمية تُرفض أو تتأجل لأن الطلب مدفون في وسط النص. هنا تختار نوع الخطاب، تملا البيانات، وتاخد نصًا مرتّبًا بالترتيب الرسمي: واقعة، طلب، مهلة، مرفقات — بلا حشو وبلا عبارات قديمة ميتة.</p>
+    <ul class="stats">
+      <li><b>٥</b> أنواع خطابات</li>
+      <li><b>٣</b> فقرات فقط</li>
+      <li><b>٨</b> نقاط فحص قبل الإرسال</li>
+      <li><b>PDF</b> دليل صفحة واحدة</li>
+    </ul>
+  </div>
+</header>
+
+<section id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>الورشة</h2>
+      <p>اكتب في الخانات، والنص بيتغيّر في نفس اللحظة</p>
+    </div>
+
+    <div class="shop">
+      <div class="panel">
+        <h3>١. نوع الخطاب</h3>
+        <div class="types" id="types">
+          <button type="button" data-type="request" aria-pressed="true">طلب</button>
+          <button type="button" data-type="complaint" aria-pressed="false">شكوى</button>
+          <button type="button" data-type="apology" aria-pressed="false">اعتذار</button>
+          <button type="button" data-type="followup" aria-pressed="false">متابعة</button>
+          <button type="button" data-type="clarify" aria-pressed="false">توضيح</button>
+        </div>
+
+        <h3>٢. البيانات</h3>
+        <div class="field">
+          <label for="f-to">الجهة المرسل إليها</label>
+          <input type="text" id="f-to" value="شركة النيل للخدمات الهندسية">
+        </div>
+        <div class="field">
+          <label for="f-dept">الإدارة أو القسم (اختياري)</label>
+          <input type="text" id="f-dept" value="إدارة خدمة العملاء">
+        </div>
+        <div class="field">
+          <label for="f-subject">الموضوع في سطر واحد</label>
+          <input type="text" id="f-subject" value="طلب تعديل موعد تركيب العدّاد">
+        </div>
+        <div class="field">
+          <label for="f-fact">الواقعة: إيه اللي حصل ومتى</label>
+          <textarea id="f-fact">بتاريخ ١٢ ديسمبر ٢٠٢٦ حجزت موعدًا لتركيب العدّاد الجديد في ٢٠ ديسمبر، ووصلتني رسالة تأكيد برقم ٤٤٧١. يوم ١٨ ديسمبر اتصلت خدمة العملاء لإعادة الموعد إلى ٢٧ ديسمبر، وصادف سفري خارج المدينة.</textarea>
+        </div>
+        <div class="field">
+          <label for="f-ask">الطلب: إيه اللي محتاجه بالظبط</label>
+          <textarea id="f-ask">أطلب إعادة تحديد الموعد في الفترة من ٣ إلى ٧ يناير ٢٠٢٧، في أي يوم من ١٠ صباحًا إلى ٢ مساءً.</textarea>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="f-name">اسمك</label>
+            <input type="text" id="f-name" value="محمد سعيد">
+          </div>
+          <div class="field">
+            <label for="f-ref">رقم مرجعي (اختياري)</label>
+            <input type="text" id="f-ref" value="٤٤٧١">
+          </div>
+        </div>
+        <div class="two">
+          <div class="field">
+            <label for="f-date">التاريخ</label>
+            <input type="text" id="f-date" value="٣٠ ديسمبر ٢٠٢٦">
+          </div>
+          <div class="field">
+            <label for="f-contact">بيانات التواصل</label>
+            <input type="text" id="f-contact" value="01xxxxxxxxx · name@example.com">
+          </div>
+        </div>
+        <div class="field">
+          <label for="f-attach">المرفقات (اختياري)</label>
+          <input type="text" id="f-attach" value="صورة رسالة التأكيد">
+        </div>
+
+        <div class="actions">
+          <button class="btn" type="button" id="copy">انسخ نص الخطاب</button>
+          <button class="btn ghost" type="button" id="print">اطبع أو خد PDF</button>
+        </div>
+        <div class="copy-note" id="note"></div>
+      </div>
+
+      <div>
+        <div class="letter" id="letter" aria-live="polite">
+          <div class="l-top"><span id="p-date">٣٠ ديسمبر ٢٠٢٦</span><span id="p-ref">مرجع: ٤٤٧١</span></div>
+          <p class="l-to" id="p-to">السيد/ة مدير إدارة خدمة العملاء</p>
+          <p class="l-meta" id="p-org">شركة النيل للخدمات الهندسية</p>
+          <p class="l-subject" id="p-subject">الموضوع: طلب تعديل موعد تركيب العدّاد</p>
+          <p class="l-salut">تحية طيبة وبعد،</p>
+          <div class="l-body" id="p-body"></div>
+          <div class="l-sign">
+            <span>وتفضلوا بقبول فائق الاحترام،</span>
+            <b id="p-name">محمد سعيد</b>
+            <span id="p-contact">01xxxxxxxxx · name@example.com</span>
+          </div>
+          <p class="l-attach" id="p-attach">المرفقات: صورة رسالة التأكيد</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>تشريح الخطاب</h2>
+      <p>ستة أجزاء، كل جزء له وظيفة واحدة</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="num">01</div><h4>الترويسة</h4><p>التاريخ ورقم المرجع أعلى الصفحة. من غير رقم مرجعي، الخطاب بيتحول لملف بلا هوية والرد بيتأخر.</p><code>التاريخ · مرجع: ٤٤٧١</code></div>
+      <div class="card"><div class="num">02</div><h4>الجهة والمخاطب</h4><p>اسم الجهة كامل، وبعده الإدارة المسؤولة. الخطاب الموجّه لـ«السيد المدير» بلا إدارة بيتنقل بين المكاتب أسبوعًا.</p><code>السيد/ة مدير إدارة …</code></div>
+      <div class="card"><div class="num">03</div><h4>الموضوع</h4><p>سطر واحد، فعل واضح في أوله: طلب، شكوى، توضيح. ممنوع «بخصوص ما تم الاتفاق عليه سابقًا» — دي عناوين بلا معلومة.</p><code>الموضوع: طلب تعديل موعد …</code></div>
+      <div class="card"><div class="num">04</div><h4>الواقعة</h4><p>أرقام وتواريخ وأسماء، بلا صفات شخصية وبلا تقييم. الجملة اللي ملهاش رقم أو تاريخ بتتشال.</p><code>بتاريخ ١٢ ديسمبر حجزت …</code></div>
+      <div class="card"><div class="num">05</div><h4>الطلب</h4><p>جملة واحدة قابلة للتنفيذ: إيه المطلوب، وإمتى، وإزاي يتواصلوا معاك. الطلب الغامض بيرجعلك سؤال.</p><code>أطلب إعادة تحديد الموعد …</code></div>
+      <div class="card"><div class="num">06</div><h4>المرفقات</h4><p>تتكتب بالاسم في آخر الخطاب، ولو أكتر من ورقة تتكتب بالعدد. المرفق غير المذكور بيتوه.</p><code>المرفقات: صورة رسالة التأكيد</code></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>قبل ما تبعت</h2>
+      <p>ثماني نقاط، علّم عليها كلها</p>
+    </div>
+    <div class="check" id="checklist">
+      <label><input type="checkbox"> الطلب مكتوب في أول سطرين، مش في الآخر</label>
+      <label><input type="checkbox"> فيه تاريخ ورقم مرجعي</label>
+      <label><input type="checkbox"> كل واقعة معاها رقم أو تاريخ</label>
+      <label><input type="checkbox"> شِلت الصفات الشخصية والتقييمات</label>
+      <label><input type="checkbox"> اسم الجهة والإدارة مكتوبين صح</label>
+      <label><input type="checkbox"> المرفقات مذكورة بالاسم في آخر الخطاب</label>
+      <label><input type="checkbox"> الطلب فيه مهلة أو نطاق زمني واضح</label>
+      <label><input type="checkbox"> محتفظ بنسخة عندك بنفس التاريخ</label>
+      <div class="check-foot"><span id="tally">٠ من ٨</span><div class="bar-mini"><i id="prog"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>أربعة أخطاء بتضيّع الخطاب</h2>
+      <p>بدل / أفضل</p>
+    </div>
+    <div class="ba">
+      <div class="card">
+        <h4>١. الافتتاح المجاملة الطويلة</h4>
+        <p class="bad">بدل: «بعد التحية والتقدير، وأسأل الله أن يبارك فيكم…»</p>
+        <p class="good">أفضل: «تحية طيبة وبعد،» وبعدها الموضوع مباشرة.</p>
+        <p class="why">المجاملة بتأخر المعلومة، والموظف بيقرأ ٣٠ خطابًا في اليوم.</p>
+      </div>
+      <div class="card">
+        <h4>٢. الطلب المدفون</h4>
+        <p class="bad">بدل: «ولذلك ونظرًا للظروف… أرجو التكرم بالإحاطة.»</p>
+        <p class="good">أفضل: «أطلب إعادة تحديد الموعد بين ٣ و٧ يناير.»</p>
+        <p class="why">«الإحاطة» مش طلب. اللي مفيش فيه فعل تنفيذي بيتحوّل لملف.</p>
+      </div>
+      <div class="card">
+        <h4>٣. الوصف بدل الوقائع</h4>
+        <p class="bad">بدل: «الخدمة سيئة جدًا والمهندس مش متعاون.»</p>
+        <p class="good">أفضل: «اتصلت ٣ مرات في ١٨ و٢٢ و٢٦ ديسمبر ولم يصلني رد.»</p>
+        <p class="why">الوصف بيتقرأ كغضب، والتواريخ بتتقرأ كملف قابل للتحقق.</p>
+      </div>
+      <div class="card">
+        <h4>٤. مفيش مهلة</h4>
+        <p class="bad">بدل: «أرجو الرد في أقرب وقت ممكن.»</p>
+        <p class="good">أفضل: «أرجو الرد قبل ٨ يناير، وإلا سأتابع هاتفيًا على الرقم المسجّل.»</p>
+        <p class="why">«أقرب وقت» معناها عند بعض الإدارات: بعد شهر.</p>
+      </div>
+    </div>
+
+    <div class="pdfcta">
+      <p>الدليل كامل في صفحة واحدة: التشريح، الأخطاء الأربعة، وقائمة الفحص — جاهز للطباعة أو للمشاركة.</p>
+      <a href="letter-workshop.pdf">حمّل الدليل PDF</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><b>عيّنة توضيحية</b> — أداة ومحتوى من إعداد محمد سعيد. الأسماء والجهات وأرقام التواصل تجريبية.</span>
+    <span>الصياغة هنا إدارية عامة، وليست استشارة قانونية.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var T = {
+    request: {
+      open: "أتقدم إلى سيادتكم بالطلب الآتي، راجيًا التكرم بالنظر فيه:",
+      close: "أرجو التكرم بالموافقة وإبلاغي بالموعد الجديد على بيانات التواصل أدناه، وأكون شاكرًا لحسن تعاونكم."
+    },
+    complaint: {
+      open: "أتقدم إليكم بشكوى بخصوص ما هو موضّح أدناه، بعد أن استنفدت المتابعة الهاتفية دون نتيجة:",
+      close: "أرجو التكرم بمراجعة الأمر وإبلاغي بما تم، على أن يكون الرد مكتوبًا حتى أستطيع المتابعة على أساسه."
+    },
+    apology: {
+      open: "أتقدم إليكم باعتذاري عمّا هو موضّح أدناه، وأتحمّل مسؤولية ما ترتّب عليه من أثر:",
+      close: "أرجو قبول اعتذاري، وأنا على استعداد لاستكمال ما تأخّر في المواعيد التي تناسبكم."
+    },
+    followup: {
+      open: "أعود إليكم بخصوص الموضوع الموضّح أدناه، والمقدَّم إليكم دون رد حتى تاريخ هذا الخطاب:",
+      close: "أرجو التكرم بإفادتي بحالة الطلب، ولو كان ناقصًا مستندًا أوضح لكم ما هو مطلوب لإكماله."
+    },
+    clarify: {
+      open: "بالإشارة إلى الموضوع الموضّح أدناه، أود توضيح النقاط الآتية لتفادي أي سوء فهم:",
+      close: "أرجو اعتماد هذا التوضيح في ملف الموضوع، وإبلاغي إن كان هناك ما يحتاج مستندًا إضافيًا."
+    }
+  };
+  var type = 'request';
+  var $ = function(id){ return document.getElementById(id); };
+  var fields = ['f-to','f-dept','f-subject','f-fact','f-ask','f-name','f-ref','f-date','f-contact','f-attach'];
+
+  function val(id){ return ($(id).value || '').trim(); }
+
+  function render(){
+    var to = val('f-to') || '[الجهة]';
+    var dept = val('f-dept');
+    var subject = val('f-subject') || '[الموضوع]';
+    var fact = val('f-fact');
+    var ask = val('f-ask');
+    var name = val('f-name') || '[الاسم]';
+    var contact = val('f-contact');
+    var ref = val('f-ref');
+    var date = val('f-date');
+    var attach = val('f-attach');
+    var t = T[type];
+
+    $('p-date').textContent = date || '—';
+    $('p-ref').textContent = ref ? 'مرجع: ' + ref : 'بلا مرجع';
+    $('p-to').textContent = dept ? ('السيد/ة مدير ' + dept) : ('السيد/ة مدير ' + to);
+    $('p-org').textContent = to;
+    $('p-subject').textContent = 'الموضوع: ' + subject;
+    $('p-name').textContent = name;
+    $('p-contact').textContent = contact || '';
+    $('p-attach').textContent = attach ? ('المرفقات: ' + attach) : '';
+    $('p-attach').style.display = attach ? 'block' : 'none';
+
+    var html = '';
+    html += '<p>' + t.open + '</p>';
+    if (fact) html += '<p>' + fact.replace(/\n+/g, ' ') + '</p>';
+    if (ask) html += '<p>' + ask.replace(/\n+/g, ' ') + '</p>';
+    html += '<p>' + t.close + '</p>';
+    $('p-body').innerHTML = html;
+  }
+
+  function plain(){
+    var t = T[type];
+    var lines = [];
+    lines.push(val('f-date') + (val('f-ref') ? '                                                    مرجع: ' + val('f-ref') : ''));
+    lines.push('');
+    lines.push((val('f-dept') ? 'السيد/ة مدير ' + val('f-dept') : 'السيد/ة مدير ' + (val('f-to') || '[الجهة]')));
+    lines.push(val('f-to') || '[الجهة]');
+    lines.push('');
+    lines.push('تحية طيبة وبعد،');
+    lines.push('');
+    lines.push('الموضوع: ' + (val('f-subject') || '[الموضوع]'));
+    lines.push('');
+    lines.push(t.open);
+    if (val('f-fact')) lines.push(val('f-fact'));
+    if (val('f-ask')) lines.push(val('f-ask'));
+    lines.push(t.close);
+    lines.push('');
+    lines.push('وتفضلوا بقبول فائق الاحترام،');
+    lines.push(val('f-name') || '[الاسم]');
+    if (val('f-contact')) lines.push(val('f-contact'));
+    if (val('f-attach')) { lines.push(''); lines.push('المرفقات: ' + val('f-attach')); }
+    return lines.join('\n');
+  }
+
+  document.getElementById('types').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-type]');
+    if (!b) return;
+    type = b.dataset.type;
+    [].forEach.call(this.querySelectorAll('button'), function(x){
+      x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
+    });
+    render();
+  });
+
+  fields.forEach(function(id){ $(id).addEventListener('input', render); });
+
+  $('copy').addEventListener('click', function(){
+    var text = plain();
+    var note = $('note');
+    var done = function(){ note.textContent = 'تم النسخ — الصقه في بريدك أو ملف Word.'; setTimeout(function(){ note.textContent=''; }, 3200); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(text, done); });
+    } else { fallback(text, done); }
+  });
+
+  function fallback(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); done(); } catch(e){ $('note').textContent = 'النسخ مش متاح — حدّد النص وانسخه يدويًا.'; }
+    document.body.removeChild(ta);
+  }
+
+  $('print').addEventListener('click', function(){ window.print(); });
+
+  var boxes = document.querySelectorAll('#checklist input[type=checkbox]');
+  function tally(){
+    var n = 0;
+    [].forEach.call(boxes, function(b){ if (b.checked) n++; });
+    var ar = ['٠','١','٢','٣','٤','٥','٦','٧','٨'];
+    $('tally').textContent = ar[n] + ' من ٨';
+    $('prog').style.width = (n / boxes.length * 100) + '%';
+  }
+  [].forEach.call(boxes, function(b){ b.addEventListener('change', tally); });
+
+  render(); tally();
+})();
+</script>
+</body>
+</html>
