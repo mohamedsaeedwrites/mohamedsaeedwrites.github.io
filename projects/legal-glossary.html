@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مسرد المصطلحات القانونية — عربي/إنجليزي — عيّنة توضيحية</title>
+<meta name="description" content="مسرد تفاعلي للمصطلحات القانونية عربي/إنجليزي: بحث فوري، خمسة أقسام، ملاحظات على الفروق الدقيقة، وخمسة أخطاء ترجمة شائعة.">
+<meta property="og:title" content="مسرد المصطلحات القانونية — عربي/إنجليزي">
+<meta property="og:description" content="٥٦ مصطلحًا قانونيًا عربي/إنجليزي ببحث فوري وملاحظات على الفروق التي تُغيّر المعنى.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic:wght@400;500;600;700&family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F6F3EE;
+  --paper:#FFFFFF;
+  --ink:#1B1B1B;
+  --ink-soft:#414141;
+  --muted:#75716B;
+  --line:#E3DCD2;
+  --accent:#6B2233;
+  --accent-soft:#F3E7EA;
+  --gold:#A8813F;
+  --shadow:0 1px 2px rgba(27,27,27,.06),0 10px 28px rgba(27,27,27,.07);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Naskh Arabic",serif;font-size:18px;line-height:1.8;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,.ui,button,input{font-family:"Cairo",system-ui,sans-serif}
+h1,h2,h3,h4{font-weight:700;line-height:1.35;margin:0}
+.en{font-family:"Inter",system-ui,sans-serif;direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.bar{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:30}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:60px;padding-top:8px;padding-bottom:8px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Cairo",sans-serif;font-weight:700;font-size:15px}
+.seal{width:28px;height:28px;border:1.5px solid var(--accent);color:var(--accent);border-radius:50%;display:grid;place-items:center;font-size:13px;flex:0 0 auto}
+.tag{font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--accent);background:var(--accent-soft);border:1px solid #E7D3D8;border-radius:999px;padding:5px 12px;white-space:nowrap}
+
+.hero{padding:48px 0 26px}
+.kicker{font-family:"Cairo",sans-serif;font-size:13px;color:var(--accent);margin:0 0 12px;letter-spacing:.02em}
+h1{font-size:clamp(30px,4.3vw,50px);letter-spacing:-.01em;margin:0 0 16px}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{font-size:19px;color:var(--ink-soft);margin:0 0 22px;max-width:64ch}
+.stats{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:0}
+.stats li{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-family:"Cairo",sans-serif;font-size:13.5px;color:var(--ink-soft);box-shadow:var(--shadow)}
+.stats b{display:block;font-size:22px;color:var(--ink);line-height:1.25}
+
+section{padding:32px 0}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:20px}
+.sec-head h2{font-size:clamp(21px,2.6vw,29px)}
+.sec-head p{margin:0;font-family:"Cairo",sans-serif;font-size:13.5px;color:var(--muted)}
+
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.search{position:relative;flex:1 1 320px;min-width:240px}
+.search input{width:100%;border:1px solid var(--line);background:var(--paper);border-radius:12px;padding:13px 44px 13px 14px;font-size:15px;color:var(--ink);box-shadow:var(--shadow)}
+.search input:focus{outline:2px solid #DCC3C9;outline-offset:1px;border-color:#CDA9B2}
+.search .mag{position:absolute;top:50%;right:15px;transform:translateY(-50%);color:var(--muted);font-size:15px}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chips button{font-size:13px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:#FBF9F5;color:var(--ink-soft);cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.count{font-family:"Cairo",sans-serif;font-size:13px;color:var(--muted);margin:0 0 14px}
+
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.term{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);position:relative;display:flex;flex-direction:column;gap:6px}
+.term .ar{font-size:19px;font-weight:600;line-height:1.45;padding-left:34px}
+.term .en{font-family:"Inter",sans-serif;font-size:14.5px;color:var(--accent);font-weight:500;line-height:1.5}
+.term .note{margin:2px 0 0;font-size:14px;color:var(--ink-soft);line-height:1.7}
+.term .cat{font-family:"Cairo",sans-serif;font-size:11px;color:var(--muted);border-top:1px dashed var(--line);padding-top:7px;margin-top:auto}
+.copy{position:absolute;top:14px;left:14px;width:26px;height:26px;border-radius:7px;border:1px solid var(--line);background:#FBF9F5;color:var(--muted);cursor:pointer;font-size:12px;line-height:1;display:grid;place-items:center}
+.copy:hover{border-color:#CDA9B2;color:var(--accent)}
+.copy.done{background:var(--accent-soft);border-color:#E7D3D8;color:var(--accent)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);font-family:"Cairo",sans-serif;font-size:14px;padding:26px 0}
+
+.errs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.err{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:18px 20px;box-shadow:var(--shadow)}
+.err h4{font-size:15px;margin:0 0 10px}
+.err .bad,.err .good{border-radius:8px;padding:9px 12px;font-size:14.5px;margin:0 0 8px}
+.err .bad{background:#FBF0F0;border:1px solid #EFD6D6;color:#8A3A3A}
+.err .good{background:#F1F5F1;border:1px solid #D8E4D8;color:#2E5535}
+.err .why{font-family:"Cairo",sans-serif;font-size:12.5px;color:var(--muted);margin:6px 0 0}
+
+.pdfcta{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;background:linear-gradient(180deg,#FFFFFF,#FBF8F3);border:1px solid var(--line);border-radius:16px;padding:20px 24px;box-shadow:var(--shadow);margin-top:10px}
+.pdfcta p{margin:0;font-size:15px;color:var(--ink-soft)}
+.pdfcta a{font-family:"Cairo",sans-serif;font-size:14px;font-weight:700;color:#fff;background:var(--accent);border-radius:10px;padding:11px 18px;text-decoration:none;white-space:nowrap}
+
+footer{background:#fff;border-top:1px solid var(--line);margin-top:36px;padding:26px 0 34px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-family:"Cairo",sans-serif;font-size:13px;color:var(--muted)}
+footer b{color:var(--ink)}
+
+@media (max-width:1000px){ .terms{grid-template-columns:1fr 1fr} }
+@media (max-width:700px){
+  body{font-size:17px}
+  .wrap{padding:0 18px}
+  .hero{padding:34px 0 18px}
+  .terms{grid-template-columns:1fr}
+  .errs{grid-template-columns:1fr}
+  .brand{font-size:13px;white-space:nowrap}
+  .seal{width:24px;height:24px;font-size:11px}
+  .tag{font-size:11.5px;padding:4px 9px}
+  .term .ar{font-size:18px}
+}
+@media print{
+  .bar,.hero,.tools,.chips,.count,.copy,.pdfcta,footer{display:none!important}
+  body{background:#fff}
+  .terms{grid-template-columns:1fr 1fr}
+  .term{box-shadow:none;break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="brand"><span class="seal">م</span> محمد سعيد · كتابة وصياغة</div>
+    <span class="tag">عيّنة توضيحية</span>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">ترجمة قانونية · نموذج عمل</p>
+    <h1>مصطلح واحد خطأ <em>يقلب معنى البند</em></h1>
+    <p class="lead">المترجم القانوني مش بيدوّر على الكلمة المقابلة، بيدوّر على الأثر القانوني. المسرد ده بيجمع المصطلحات اللي بتتكرر في العقود والإجراءات، ومعاها الفرق اللي بيغيّر المعنى — وبحث فوري بالعربي أو بالإنجليزي.</p>
+    <ul class="stats">
+      <li><b>٥٦</b> مصطلحًا</li>
+      <li><b>٥</b> أقسام</li>
+      <li><b>٥</b> أخطاء شائعة</li>
+      <li><b>PDF</b> صفحة واحدة</li>
+    </ul>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>المسرد</h2>
+      <p>اكتب كلمة عربية أو إنجليزية، أو اختار قسمًا</p>
+    </div>
+
+    <div class="tools">
+      <div class="search"><span class="mag">⌕</span><input type="text" id="q" placeholder="مثال: إخطار · breach · تقادم" aria-label="بحث في المصطلحات"></div>
+      <div class="chips" id="chips">
+        <button type="button" data-cat="all" aria-pressed="true">الكل</button>
+        <button type="button" data-cat="عقود" aria-pressed="false">عقود</button>
+        <button type="button" data-cat="إجراءات" aria-pressed="false">إجراءات</button>
+        <button type="button" data-cat="مسؤولية" aria-pressed="false">مسؤولية</button>
+        <button type="button" data-cat="ملكية" aria-pressed="false">ملكية</button>
+        <button type="button" data-cat="تحكيم" aria-pressed="false">تحكيم</button>
+      </div>
+    </div>
+    <p class="count" id="count"></p>
+    <div class="terms" id="terms"></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>خمسة أخطاء تُقرأ في المحكمة</h2>
+      <p>الخطأ · الصح · السبب</p>
+    </div>
+    <div class="errs">
+      <div class="err">
+        <h4>١. اختصاص ← specialization</h4>
+        <p class="bad">الخطأ: <span class="en">The court's specialization</span></p>
+        <p class="good">الصح: <span class="en">The court's jurisdiction</span></p>
+        <p class="why">«اختصاص» هنا سلطة نظر الدعوى، مش مجال التخصص. الخطأ ده بيحوّل بندًا إجرائيًا لوصف وظيفي.</p>
+      </div>
+      <div class="err">
+        <h4>٢. تنفيذ الحكم ← implementation</h4>
+        <p class="bad">الخطأ: <span class="en">implementation of the judgment</span></p>
+        <p class="good">الصح: <span class="en">enforcement of the judgment</span></p>
+        <p class="why"><span class="en">Implementation</span> للسياسات والبرامج؛ الحكم بيتنفّذ جبرًا، وده <span class="en">enforcement</span>.</p>
+      </div>
+      <div class="err">
+        <h4>٣. حجز ← reservation</h4>
+        <p class="bad">الخطأ: <span class="en">reservation of the assets</span></p>
+        <p class="good">الصح: <span class="en">attachment / seizure of the assets</span></p>
+        <p class="why"><span class="en">Reservation</span> حجز مطعم. الحجز القضائي <span class="en">attachment</span>، والتنفيذي <span class="en">seizure</span>.</p>
+      </div>
+      <div class="err">
+        <h4>٤. إقرار ← decision</h4>
+        <p class="bad">الخطأ: <span class="en">the defendant's decision</span></p>
+        <p class="good">الصح: <span class="en">the defendant's admission / acknowledgment</span></p>
+        <p class="why">«الإقرار» في الإثبات اعتراف بحقيقة، مش قرار. الترجمة الغلط بتغيّر وصف الواقعة نفسها.</p>
+      </div>
+      <div class="err">
+        <h4>٥. وكالة ← agency دايمًا</h4>
+        <p class="bad">الخطأ: <span class="en">agency</span> في ترجمة توكيل رسمي</p>
+        <p class="good">الصح: <span class="en">power of attorney</span> للتوكيل الرسمي، و<span class="en">agency</span> لعقد الوكالة التجاري</p>
+        <p class="why">الاتنين «وكالة» بالعربي، لكن الأول مستند تفويض والثاني عقد. الخلط بيفسد بند التوقيع.</p>
+      </div>
+      <div class="err">
+        <h4>قاعدة عملية</h4>
+        <p class="good">لو المصطلح بيحدد حقًا أو ميعادًا أو جزاءً، اكتب المصدر الإنجليزي جنبه في الهوامش بدل ما تختار مرادفًا وتكمّل.</p>
+        <p class="why">المرادف اللي «بيقرأ حلو» بيكلّف العميل أكتر من حاشية صريحة.</p>
+      </div>
+    </div>
+
+    <div class="pdfcta">
+      <p>نسخة PDF بصفحة واحدة: ٢٤ مصطلحًا أساسيًا في جدول، وخمسة أخطاء شائعة — جاهزة للطباعة أو للمشاركة مع فريق الترجمة.</p>
+      <a href="legal-glossary.pdf">حمّل المسرد PDF</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><b>عيّنة توضيحية</b> — مسرد مصطلحاني من إعداد محمد سعيد للمترجمين والمحررين. مش استشارة قانونية، والمراجع النهائية لأي بند هي النص الرسمي.</span>
+    <span>البحث يعمل على ٥٦ مصطلحًا داخل الصفحة، بلا إنترنت.</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var T = [
+    {ar:"إخلال جوهري",en:"material breach",cat:"عقود",note:"«جوهري» مش «كبير»: الإخلال اللي بيسمح للطرف التاني بالفسخ."},
+    {ar:"شرط جزائي",en:"penalty clause / agreed damages",cat:"عقود",note:"في القانون المصري هو التعويض الاتفاقي، والقاضي يقدر يعدّله لو المبلغ مبالغ فيه."},
+    {ar:"تعويض اتفاقي",en:"liquidated damages",cat:"عقود",note:"تقدير مسبق للضرر في العقد، بدل ما يُثبت بعد الإخلال."},
+    {ar:"قوة قاهرة",en:"force majeure",cat:"عقود",note:"حدث خارج عن الإرادة يستحيل معه التنفيذ — مش أي صعوبة في التنفيذ."},
+    {ar:"ظروف طارئة",en:"hardship / changed circumstances",cat:"عقود",note:"غير القوة القاهرة: بترتّب إعادة تفاوض، مش انقضاء الالتزام."},
+    {ar:"عقد إذعان",en:"contract of adhesion",cat:"عقود",note:"شروط يفرضها طرف بلا تفاوض حقيقي، وبتتفسّر ضد من صاغها."},
+    {ar:"التزام ببذل عناية",en:"obligation of means / duty of care",cat:"عقود",note:"مطلوب منك الجهد المهني، مش نتيجة مضمونة."},
+    {ar:"التزام بتحقيق نتيجة",en:"obligation of result",cat:"عقود",note:"النتيجة نفسها هي محل الالتزام، وعبء إثبات الفشل على المدين."},
+    {ar:"إبرام العقد",en:"conclusion of the contract",cat:"عقود",note:"لحظة تطابق الإيجاب والقبول، مش التوقيع على الورق."},
+    {ar:"فسخ العقد",en:"termination / rescission",cat:"عقود",note:"«فسخ» للعقد؛ «إبطال» للتصرف أو القرار. الاتنين مش كلمة واحدة."},
+    {ar:"بطلان",en:"nullity (void)",cat:"عقود",note:"البطلان المطلق لا يُجيزه الإجازة؛ النسبي قابل للإجازة."},
+    {ar:"قابلية الإبطال",en:"voidability",cat:"عقود",note:"التصرف صحيح لحد ما يُطلب إبطاله — مش باطل من الأصل."},
+    {ar:"إقرار",en:"acknowledgment / admission",cat:"عقود",note:"اعتراف بحقيقة أو حق؛ مش «decision»."},
+    {ar:"وكالة",en:"agency (contract)",cat:"عقود",note:"عقد الوكالة التجاري — غير «التوكيل» الرسمي."},
+    {ar:"توكيل رسمي",en:"power of attorney",cat:"عقود",note:"مستند تفويض موثّق، وبيتحدد فيه نطاق التصرفات."},
+    {ar:"كفالة",en:"suretyship / guarantee",cat:"عقود",note:"التزام شخصي بالدين مع المدين — مش تأمين ولا رهن."},
+    {ar:"كفيل",en:"guarantor / surety",cat:"عقود",note:"اللي التزم بالدين؛ في الترجمة المالية «guarantor» أوضح."},
+    {ar:"رهن",en:"pledge / mortgage",cat:"عقود",note:"«pledge» للمنقول، «mortgage» للعقار — التمييز جوهري في بند الضمان."},
+    {ar:"حوالة حق",en:"assignment of a right",cat:"عقود",note:"نقل الحق نفسه لدائن آخر، وبتستلزم رضا المدين أحيانًا."},
+    {ar:"حوالة دين",en:"assignment of a debt",cat:"عقود",note:"نقل المدين للالتزام — مش نقل الحق؛ الفرق بيحدد مين المسؤول."},
+    {ar:"إخطار",en:"notice",cat:"عقود",note:"الإخطار القانوني اللي بترتّب عليه آثار (فسخ، مطالبة) هو «notice»."},
+    {ar:"مهلة إخطار",en:"notice period",cat:"عقود",note:"المدة المتفق عليها قبل أي إجراء — رقم بيحدد صحة الإجراء."},
+    {ar:"شرط عدم منافسة",en:"non-compete clause",cat:"عقود",note:"بيتحدد بمكان وزمان ونشاط، وإلا بقى تعجيزًا."},
+    {ar:"اختصاص",en:"jurisdiction",cat:"إجراءات",note:"سلطة نظر الدعوى — مش «specialization»."},
+    {ar:"عدم اختصاص",en:"lack of jurisdiction",cat:"إجراءات",note:"دفع شكلي بيتقدم قبل الدفاع في الموضوع، مش بعده."},
+    {ar:"إعلان",en:"service of process",cat:"إجراءات",note:"إعلان الأوراق القضائية؛ «إشعار» إبلاغ عادي، و«إخطار» إنذار قانوني."},
+    {ar:"صحيفة الدعوى",en:"statement of claim",cat:"إجراءات",note:"الورقة اللي فيها الطلبات وأسبابها — «claim form» في بعض الأنظمة."},
+    {ar:"استئناف",en:"appeal",cat:"إجراءات",note:"إعادة نظر في الموضوع والوقائع، وله ميعاد محدد."},
+    {ar:"نقض",en:"cassation",cat:"إجراءات",note:"طعن في تطبيق القانون مش في الوقائع — «cassation» أدق من «appeal»."},
+    {ar:"حكم نهائي",en:"final judgment",cat:"إجراءات",note:"الحكم اللي استنفد طرق الطعن، وممكن يُنفّذ فورًا."},
+    {ar:"حكم تمهيدي",en:"interlocutory judgment",cat:"إجراءات",note:"حكم في مسألة فرعية أثناء نظر الدعوى، مش منهيًا للخصومة."},
+    {ar:"تنفيذ الحكم",en:"enforcement of the judgment",cat:"إجراءات",note:"جبر، مش «implementation»."},
+    {ar:"حجز",en:"attachment / seizure",cat:"إجراءات",note:"«attachment» وقائي، «seizure» تنفيذي — مش «reservation»."},
+    {ar:"تقادم",en:"limitation / prescription",cat:"إجراءات",note:"مضي المدة اللي بيسقط بها الحق في الادعاء أو الحق نفسه."},
+    {ar:"انقطاع التقادم",en:"interruption of limitation",cat:"إجراءات",note:"بيبدأ الميعاد من الأول — مش «وقف» اللي بيوقف العدّ فقط."},
+    {ar:"إثبات",en:"evidence / proof",cat:"إجراءات",note:"«evidence» للأدلة المقدمة، «proof» لنتيجة الإثبات."},
+    {ar:"عبء الإثبات",en:"burden of proof",cat:"إجراءات",note:"بيقع على مدّعي الادعاء، إلا ما استثناه القانون صريحًا."},
+    {ar:"يمين",en:"oath",cat:"إجراءات",note:"وسيلة إثبات حاسمة في بعض النزاعات — مش «sworn statement»."},
+    {ar:"صلح",en:"settlement",cat:"إجراءات",note:"اتفاق بين الخصوم بغير حكم؛ الصلح القضائي يُثبّت في محضر."},
+    {ar:"خبير",en:"expert witness / court expert",cat:"إجراءات",note:"الخبير المعيّن من المحكمة غير شاهد الخبرة اللي بيختاره طرف."},
+    {ar:"تحكيم",en:"arbitration",cat:"تحكيم",note:"طريق اتفاقي، وشرطه بيغطي النزاعات المستقبلية."},
+    {ar:"هيئة تحكيم",en:"arbitral tribunal",cat:"تحكيم",note:"مش «panel» في كل السياقات؛ «tribunal» أدق في الترجمة القانونية."},
+    {ar:"حكم تحكيم",en:"arbitral award",cat:"تحكيم",note:"«award» مش «judgment»؛ والتنفيذ بيتم بأمر من المحكمة."},
+    {ar:"شرط تحكيم",en:"arbitration clause",cat:"تحكيم",note:"لازم يغطي موضوعًا قابلًا للتحكيم، وإلا بقى باطلًا في هذه الحدود."},
+    {ar:"مسؤولية تقصيرية",en:"tortious liability",cat:"مسؤولية",note:"عن فعل خاطئ مستقل عن أي عقد — «tortious» مش «criminal»."},
+    {ar:"خطأ جسيم",en:"gross negligence",cat:"مسؤولية",note:"درجة من الإهمال بترفع المسؤولية وبتسقط شروط الإعفاء."},
+    {ar:"تعويض",en:"compensation / damages",cat:"مسؤولية",note:"«damages» في دعوى التعويض، «compensation» للمبلغ المدفوع."},
+    {ar:"ضرر أدبي",en:"moral damages",cat:"مسؤولية",note:"أثر نفسي أو معنوي؛ «moral» هنا ليست أخلاقية."},
+    {ar:"إثراء بلا سبب",en:"unjust enrichment",cat:"مسؤولية",note:"دعوى مستقلة لها شروطها؛ مش تعويض عن خطأ."},
+    {ar:"فضالة",en:"negotiorum gestio",cat:"مسؤولية",note:"تصرف في شؤون الغير بلا توكيل لحماية مصلحته."},
+    {ar:"مسؤولية المتبوع",en:"vicarious liability",cat:"مسؤولية",note:"مسؤولية المتبوع عن فعل التابع — «vicarious» مش «joint»."},
+    {ar:"ملكية",en:"ownership",cat:"ملكية",note:"«ownership» للحق، «title» للسند أو المستند الدال عليه."},
+    {ar:"حيازة",en:"possession",cat:"ملكية",note:"الحيازة وضع مادي، مش دليل ملكية؛ الفرق بينهم بيقرر من له أولوية."},
+    {ar:"حق انتفاع",en:"usufruct",cat:"ملكية",note:"حق استعمال واستغلال العين مع الاحتفاظ بالملكية لغير المنتفع."},
+    {ar:"حق ارتفاق",en:"easement",cat:"ملكية",note:"حق على عقار الغير لمصلحة عقار آخر — مش «right of way» دايمًا."},
+    {ar:"شهر عقاري",en:"registration (land registry)",cat:"ملكية",note:"«registration» أو «recordation»؛ الشهر هو ما ينشئ الحجية أمام الغير."}
+  ];
+
+  var q = document.getElementById('q');
+  var terms = document.getElementById('terms');
+  var countEl = document.getElementById('count');
+  var cat = 'all';
+  var arNums = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+
+  function norm(s){ return (s||'').toLowerCase().replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/[ىي]/g,'ي').trim(); }
+
+  function toAr(n){ return String(n).split('').map(function(d){ return arNums[+d]; }).join(''); }
+
+  function render(){
+    var needle = norm(q.value);
+    var list = T.filter(function(t){
+      if (cat !== 'all' && t.cat !== cat) return false;
+      if (!needle) return true;
+      return norm(t.ar).indexOf(needle) > -1 || norm(t.en).indexOf(needle) > -1 || norm(t.note).indexOf(needle) > -1;
+    });
+    countEl.textContent = list.length ? (toAr(list.length) + ' مصطلحًا') : '';
+    if (!list.length) {
+      terms.innerHTML = '<p class="empty">مفيش نتيجة بالكلمة دي. جرّب جذر الكلمة أو القسم.</p>';
+      return;
+    }
+    var html = '';
+    list.forEach(function(t){
+      html += '<article class="term">'
+        + '<button class="copy" type="button" data-copy="' + t.ar + ' — ' + t.en + '" title="انسخ المصطلح">⧉</button>'
+        + '<div class="ar">' + t.ar + '</div>'
+        + '<div class="en">' + t.en + '</div>'
+        + '<p class="note">' + t.note + '</p>'
+        + '<div class="cat">' + t.cat + '</div>'
+        + '</article>';
+    });
+    terms.innerHTML = html;
+  }
+
+  q.addEventListener('input', render);
+
+  document.getElementById('chips').addEventListener('click', function(e){
+    var b = e.target.closest('button[data-cat]');
+    if (!b) return;
+    cat = b.dataset.cat;
+    [].forEach.call(this.querySelectorAll('button'), function(x){ x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+    render();
+  });
+
+  terms.addEventListener('click', function(e){
+    var b = e.target.closest('.copy');
+    if (!b) return;
+    var text = b.dataset.copy;
+    var ok = function(){ b.classList.add('done'); b.textContent = '✓'; setTimeout(function(){ b.classList.remove('done'); b.textContent = '⧉'; }, 1400); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(ok, function(){});
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand('copy'); ok(); } catch(err){}
+      document.body.removeChild(ta);
+    }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
